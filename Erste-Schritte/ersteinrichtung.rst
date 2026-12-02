@@ -28,6 +28,7 @@ Steuern, Zahlung und Versand
 Prüfen Sie unter :menuselection:`Einstellungen --> Mandant --> Steuersätze`
 die Steuersätze, die Sie für Ihre Artikel und Geschäftsfälle benötigen.
 Stimmen Sie diese Einstellungen bei Bedarf mit Ihrer Buchhaltung ab.
+Prüfen Sie auch die benötigten :doc:`Währungen und Sprachen </System/stammdaten>`.
 
 Legen Sie unter :menuselection:`Einstellungen --> Mandant --> Zahlungsarten`
 die benutzten Zahlungsarten an, beispielsweise Vorkasse. Bei einer

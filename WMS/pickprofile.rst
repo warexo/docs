@@ -30,9 +30,29 @@ bereits versendete und nicht kommissionierbare Aufträge aus.
 Die Anzahl der Aufträge im Profil kann daher kleiner sein als die Anzahl
 der offenen Aufträge in der Warenwirtschaft.
 
-Legen Sie spezifische DQL-Bedingungen zusammen mit Ihrem Administrator fest.
-Prüfen Sie insbesondere die Auswahl der Aufträge, bevor Sie eine
-Kommissionierung starten.
+Ein Profil nur für Auftragsnummern, die mit ``WEB-``
+beginnen, lässt sich zum Beispiel so hinterlegen:
+
+.. code-block:: text
+
+   web||Webshop-Aufträge||e.orderNumber LIKE 'WEB-%'||||locationsort
+
+Verwenden Sie dieses Beispiel nur, wenn Ihr Nummernkreis
+tatsächlich diesem Muster entspricht. Die internen DQL-Aliasse
+sind ``e`` für den Auftrag, ``offer`` für das Angebot,
+``shipping`` für die Versandart und ``payment`` für die
+Zahlungsart. Zwischen Bedingung und Sortierung bleibt bei
+einem Profil ohne zusätzliche Joins ein leeres Feld.
+
+Mit ``locationsort`` wird die Auftragsreihenfolge anhand
+der kleinsten Lagerplatzsortierung der benötigten Artikel
+ermittelt. Das Profil erscheint nur, wenn mindestens
+ein passender kommissionierbarer Auftrag gefunden wird.
+
+Legen Sie weitergehende DQL-Joins und dynamisch per Twig
+erzeugte Profile zusammen mit Ihrem Administrator fest.
+Kontrollieren Sie insbesondere die Auswahl der Aufträge,
+bevor Sie eine Kommissionierung starten.
 
 Kommissionierwagen verwenden
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~

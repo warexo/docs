@@ -10,5 +10,6 @@ Artikelpflege
    optionen
    attribute
    hersteller
+   ean-verwaltung
    seriennummern
    mhd

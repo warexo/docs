@@ -14,3 +14,5 @@ System
    nummernkreise
    backups
    hintergrundjobs
+   stammdaten
+   taxonomie

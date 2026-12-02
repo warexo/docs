@@ -57,9 +57,33 @@ Suchindex
 In den Mandanteneinstellungen gibt es das Feld
 :guilabel:`Suchindex für Grids`. Dort lässt sich ein Suchindex für
 bestimmte Entitäten und deren Suchfelder konfigurieren.
-Diese Option verändert die technische Suche in den Listen.
-Eine falsche Feldzuordnung kann zu fehlenden Suchtreffern führen.
-Stimmen Sie die Konfiguration daher mit Ihrem Administrator ab.
+Das Feld enthält ein JSON-Objekt mit dem vollständigen
+Entity-Klassennamen als Schlüssel und einer Liste der zu
+indizierenden Felder als Wert. Die Mandanteneinstellungen
+enthalten beispielsweise folgenden Aufbau:
+
+.. code-block:: json
+
+   {
+     "Aggrosoft\\WAWIBundle\\Entity\\Customer": [
+       "customerNumber", "lastName", "company"
+     ],
+     "Aggrosoft\\WAWIBundle\\Entity\\Product": [
+       "sku", "title"
+     ]
+   }
+
+Die doppelten Backslashes gehören zur JSON-Schreibweise.
+Die Liste enthält die technischen Feldnamen, nicht die
+angezeigten Spaltentitel.
+
+Warexo aktualisiert Indexeinträge bei Änderungen der
+betroffenen Datensätze. Die Indexkonfiguration allein
+belegt nicht, dass der gesamte Altbestand bereits indiziert
+wurde. Klären Sie vor der Aktivierung die Behandlung
+bestehender Datensätze mit dem zuständigen Administrator.
+Eine falsche Feldzuordnung oder ein unvollständiger Index
+kann zu fehlenden Suchtreffern in den Listen führen.
 
 Für Aktionen, die manuell einen Workflow auslösen sollen, siehe
 :doc:`/Automatisierung/workflow-events`.

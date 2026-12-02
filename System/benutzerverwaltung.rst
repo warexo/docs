@@ -67,6 +67,19 @@ Die Kennung eines individuellen Formularwidgets wird im
 angezeigt. Verwenden Sie die richtige Kennung statt einer frei
 gewählten Bezeichnung.
 
+Beispiele aus den Standardformularen:
+
+* ``wid-id-product-stock``: Artikelwidget Lager
+* ``wid-id-order-details``: Bestelldetails
+* ``wid-id-orderbuyinglist-details``: Details einer Einkaufsliste
+
+Suchen Sie die Kennung im Formular-Assistenten. Bei
+abweichenden eigenen Formularen gilt die dort konfigurierte
+Kennung. Prüfen Sie anschließend, welche Widgets in der
+Benutzer- oder Benutzergruppenkonfiguration zur Auswahl
+stehen. Ein Ausschluss gilt auch dann, wenn er über eine
+der Gruppen des Benutzers vererbt wird.
+
 Objektgruppen
 ~~~~~~~~~~~~~
 
@@ -113,6 +126,10 @@ Wenn ein Mitarbeiter sein Gerät verloren hat, wenden Sie sich
 an den zuständigen Administrator. Dieser muss die Identität und
 Berechtigung des Mitarbeiters prüfen, bevor der Zugang neu
 eingerichtet wird.
+Bei einem Benutzer mit aktiver 2FA steht Administratoren in
+der Benutzerbearbeitung die Aktion :guilabel:`2FA deaktivieren`
+zur Verfügung. Lassen Sie den Mitarbeiter danach die
+Zwei-Faktor-Authentifizierung erneut einrichten.
 
 WMS-Zugang
 ~~~~~~~~~~

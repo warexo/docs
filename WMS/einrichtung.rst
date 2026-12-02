@@ -64,9 +64,38 @@ Das WMS unterscheidet anhand des Präfixes verschiedene Warexo-Barcodes:
    * - ``WA.PL.``, ``WA.PA.``, ``WA.LS.``
      - Zuordnung zu einem Auftrag in der Kommissionierung
 
-Artikelbarcodes benötigen keines dieser Präfixe. Bei bestimmten GS1-Barcodes
-kann das WMS auch die enthaltene Charge und das MHD übernehmen. Kontrollieren
-Sie die erkannten Angaben vor der Buchung.
+Artikelbarcodes benötigen keines dieser Präfixe.
+Die normale Artikelzuordnung erfolgt über die EAN.
+
+GS1-Barcodes mit Zusatzdaten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Der WMS-Parser prüft lange Barcodes, die mit ``01``
+beginnen. Auf diese Kennung muss die 14-stellige GTIN
+folgen. Bei einer führenden Null versucht Warexo
+gegebenenfalls auch die Suche nach der 13-stelligen EAN.
+
+Für die Zusatzdaten wertet der Parser feste Positionen aus:
+
+* Folgt unmittelbar auf die GTIN die Kennung ``15`` oder
+  ``17``, liest Warexo danach sechs Stellen für das Datum
+  (JJMMTT). Nach zwei weiteren Zeichen übernimmt der
+  Parser den Rest als Seriennummer.
+* Beginnt der Zusatz mit ``10``, entnimmt Warexo das Datum
+  aus den letzten sechs Stellen und übernimmt den
+  dazwischenliegenden Chargenwert in das Seriennummernfeld.
+
+Dies ist keine allgemeine Unterstützung aller GS1-Reihenfolgen
+oder variablen Feldlängen. Prüfen Sie mit den tatsächlich
+verwendeten Etiketten, ob der Artikel sowie MHD und Chargen-
+bzw. Seriennummer korrekt angezeigt werden. Korrigieren Sie
+die Werte vor der Buchung, falls der Scanner oder das WMS
+die Zusatzdaten nicht vollständig übernimmt.
+
+Die derzeitige WMS-Oberfläche arbeitet mit Tastatureingaben.
+Eine direkte Einrichtung eines WebHID-Scanners wird nicht
+angeboten. Die Modellkompatibilität hängt auch davon ab,
+welche Zeichen der Scanner an den Browser übermittelt.
 
 Ohne Scanner arbeiten
 ~~~~~~~~~~~~~~~~~~~~~
