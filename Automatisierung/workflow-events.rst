@@ -127,3 +127,21 @@ Retoure
     - Event "Lagerbestand aktualisiert" für jeden retournierten Artikel (update.stock)
     - Event "Retoure gebucht" (order.returned)
     
+
+
+Eigene Schaltflächen organisieren
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Mit :guilabel:`Aktionsgruppe` können Sie ähnliche Workflow-Events
+gruppieren, statt jede Aktion einzeln im Menü anzuzeigen. Bei
+Aktionen, die Bestellungen verändern oder E-Mails auslösen,
+kann eine Sicherheitsabfrage verhindern, dass ein versehentlicher
+Klick den Vorgang unmittelbar startet.
+
+Benennen Sie die Schaltfläche so, dass der Anwender ihre Wirkung
+erkennt. Für eine Aktion, die z. B. nur ein Label erzeugt, wäre
+„Versandlabel erstellen“ eindeutiger als „Versenden“.
+
+Ein selbst angelegtes Event führt noch keine Aktion aus. Erst der
+verknüpfte aktive Workflow legt fest, welche Bedingungen geprüft
+und welche Aktionen beim Klick ausgeführt werden.
