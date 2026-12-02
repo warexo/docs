@@ -215,3 +215,18 @@ Verträge verwalten
 Verträge können manuell oder automatisch gesperrt oder gekündigt werden. Eine Sperre verhindert dass weitere Aufträge
 generiert werden, diese Sperre kann wieder aufgehoben werden (Zahlungsverzug etc.). Ein gekündigter Vertrag erzeugt
 keine Aufträge mehr (normale Kündigung).
+
+Verträge im laufenden Betrieb
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Prüfen Sie bei einem bestehenden Abonnement den Vertragsstatus,
+den nächsten vorgesehenen Auftrag und die Zahlungsbedingungen.
+Bei Änderungen der Menge oder Vertragslaufzeit achten Sie darauf,
+welche Aufträge bereits erzeugt wurden. Eine Vertragsänderung
+ändert bereits angelegte Bestellungen nicht zwangsläufig.
+
+Zusätzliche Vertragsfelder können als Extrafelder eingerichtet
+werden. Durch die Workflow-Aktionen zum Sperren oder Kündigen
+von Abonnementverträgen lassen sich auch individuelle Abläufe
+abbilden. Prüfen Sie vor einer Kündigung die bereits erzeugten
+Bestellungen.

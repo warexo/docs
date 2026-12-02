@@ -138,3 +138,20 @@ Buchen (4)
 
 Klicken Sie auf Buchen um den Bon zu drucken und den Vorgang abzuschließen,
 die Kasse öffnet sich und Sie können dem Kunden sein mögliches Rückgeld übergeben.
+
+
+Gutscheine und Guthabenkarten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Ein Gutschein und ein Kunden-Guthaben können unterschiedliche
+Zahlungs- bzw. Rabattvorgänge sein. Wählen Sie die für den
+jeweiligen Gutschein oder die Karte vorgesehene Funktion.
+
+Bei einem Gutschein mit verbleibendem Guthaben gibt es in den
+neueren Versionen den Gutscheinbon für den Restwert. Prüfen
+Sie den angegebenen Restbetrag und geben Sie dem Kunden den
+vorgesehenen Bon aus.
+
+Eine Guthabenkarte wird über die dafür vorgesehene Artikel-
+und Kundenkonfiguration verwendet. Siehe
+:doc:`/Diskonte/guthabenkarten`.

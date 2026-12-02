@@ -149,3 +149,13 @@ POS Einrichtung
 ~~~~~~~~~~~~~~~~~~~~~~
 
 Siehe :doc:`POS Einrichtung </Point-of-Sale-POS/einrichtung>`
+
+Mengenabfrage
+~~~~~~~~~~~~~
+
+Mit :guilabel:`Mengenabfrage: ausgeschlossene Mengeneinheiten`
+können Sie festlegen, für welche Mengeneinheiten die
+Mengenabfrage nicht angezeigt werden soll. Prüfen Sie die
+Artikel mit abweichenden Verkaufseinheiten, damit die im
+Warenkorb erfasste Menge der tatsächlich verkauften Menge
+entspricht.

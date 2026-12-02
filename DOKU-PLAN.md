@@ -88,7 +88,7 @@ Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Techni
 - [x] Automatisierung und Administration
 - [x] Schnittstellen und Plugins
 - [x] Artikelstammdaten, Import und Reporting
-- [ ] P2-Funktionsbereiche
+- [x] P2-Funktionsbereiche
 - [ ] Navigation und bestehende Build-Warnungen
 
 Die Überarbeitung erfolgt anhand des aktuellen Quellcodes und der bestehenden Dokumente. Nach Abstimmung gehören Anwendungstests, Testinstanzen und neue Screenshots nicht zum Auftrag. Offene fachliche Details werden hier vorgemerkt statt vermutet.

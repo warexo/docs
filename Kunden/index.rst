@@ -9,3 +9,5 @@ Kunden
    laender
    bundeslaender
    kontakt
+   kundengruppen
+   kommunikation

@@ -93,7 +93,7 @@ Zusätzliche Materialmenge für jede Bestellung
     **Diese Einstellung wirkt sich global aus, unabhängig von der Materialzuweisung**
 
 Fertigungsauftrag
-    Diese Funktion ist experimentell, nicht aktivieren
+    Für vorgefertigte Artikel mit Produktionsabwicklung. Siehe :doc:`/Produktion/index`.
 
 Materialien
     Fügen Sie hier die einzelnen Stücke hinzu aus denen der Artikel bestehen soll. Es können nur Artikel gewählt werden
