@@ -181,3 +181,18 @@ Supportdauer
 Lizenzupdate Preis
     Wieviel Prozent des ursprünglichen Preises für eine Supportverlängerung fällig werden
 
+
+
+Preise für mehrere Kunden oder Kanäle
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Beginnen Sie mit dem Basispreis des Artikels und
+kontrollieren Sie die Netto- bzw. Bruttoeinstellung
+des Mandanten. Für abweichende Verkaufspreise verwenden
+Sie die vorgesehenen Verkaufskonditionen und Staffelpreise.
+
+Prüfen Sie anschließend den Preis im konkreten Angebot.
+Kundengruppe, Menge, zusätzliche Konditionen und
+Rabatte können den tatsächlich berechneten Preis verändern.
+Der für einen Vertriebskanal ausgegebene Preis kann
+ebenfalls von dessen Einstellungen abhängen.

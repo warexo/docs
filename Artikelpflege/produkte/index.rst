@@ -7,7 +7,9 @@ Produkte werden über :menuselection:`Produkte --> Produktliste --> Neues Produk
    :caption: Inhalt
    :maxdepth: 2
 
+   artikeltypen
    stamm
+   lizenzen
    varianten
    preise
    lager

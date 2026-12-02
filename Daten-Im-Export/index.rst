@@ -9,6 +9,7 @@ Daten Im-/Export
    extrafelder
    webshop
    csv-import
+   import-beispiele
    import-schemas
    reporting
    report-schemas

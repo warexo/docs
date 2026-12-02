@@ -87,7 +87,7 @@ Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Techni
 - [x] Rechnungen und Buchhaltung
 - [x] Automatisierung und Administration
 - [x] Schnittstellen und Plugins
-- [ ] Artikelstammdaten, Import und Reporting
+- [x] Artikelstammdaten, Import und Reporting
 - [ ] P2-Funktionsbereiche
 - [ ] Navigation und bestehende Build-Warnungen
 

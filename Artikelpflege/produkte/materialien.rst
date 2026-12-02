@@ -105,3 +105,21 @@ Materialien aus Optionen
     können Sie hier die Menge der Materialien pro Optionsauswahl festlegen.
     Hiermit wird das Feld Menge im Material der Option überschrieben.
 
+
+
+Beispiel zur Bestandsberechnung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Ein Set benötigt zwei Stück von Material A und ein Stück
+von Material B. Wenn A noch zwölf und B vier verfügbare
+Einheiten besitzt, ergeben sich höchstens vier Sets.
+Die Materialmenge pro Set ist entscheidend, nicht nur
+der niedrigste absolute Materialbestand.
+
+Berücksichtigen Sie zusätzlich Reservierungen,
+Lagerpuffer sowie die Einstellungen des Mandanten.
+Zählen und buchen Sie bei einem Materialset die tatsächlichen
+Komponenten, statt den berechneten Set-Bestand direkt zu ändern.
+
+Fertigungsaufträge für vorgefertigte Artikel sind davon
+zu unterscheiden. Siehe :doc:`/Produktion/index`.

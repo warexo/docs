@@ -6,7 +6,7 @@ Mit der CSV-Import Funktion können massenweise Daten aus einer Datei eingelesen
 CSV-Import erstellen
 ~~~~~~~~~~~~~~~~~~~~
 
-Erstellen Sie einen neuen Report über :menuselection:`Systemverwaltung --> Im-/Export --> CSV-Import --> Neuer CSV-Import`
+Erstellen Sie einen neuen Import über :menuselection:`Systemverwaltung --> Im-/Export --> CSV-Import --> Neuer CSV-Import`
 
 Tabelle
     Bestimmt die Art von Daten die importiert werden soll
@@ -190,3 +190,20 @@ Downloadjob Kommando
     Wenn der CSV-Import Bilder herunterladen soll muss dieser Cronjob laufen um die zugehörigen Bilder schrittweise auf Ihren Server herunterzuladen.
 
     .. attention:: Ohne diesen Cronjob können keine Bilder von entfernten Servern heruntergeladen werden. Bitte warten Sie mit weiteren Exporten der Daten bis alle Bilder heruntergeladen wurden!
+
+
+Import kontrollieren
+~~~~~~~~~~~~~~~~~~~~
+
+Achten Sie bei der Übernahme aus anderen Systemen auf
+eindeutige Schlüssel, Zeichensatz, Dezimaltrennzeichen und
+vollständige Spaltenzuordnungen.
+
+Importieren Sie nicht mehrfach dieselben Bewegungen oder
+Positionen, bevor geklärt ist, ob die Zuordnung über den
+Primärschlüssel funktioniert. Bei fehlgeschlagenen Zeilen
+prüfen Sie die konkrete Meldung und den Zustand bereits
+übernommener Daten.
+
+Konkrete Beispieldateien und die jeweiligen Voraussetzungen
+finden Sie unter :doc:`import-beispiele`.

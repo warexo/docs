@@ -9,7 +9,7 @@ die notwendigen Zeilen zu exportieren. Aktuell erzeugt Warexo CSV Dateien, weite
 Einen Report erstellen
 ~~~~~~~~~~~~~~~~~~~~~~
 
-Erstellen Sie einen neuen Report über :menuselection:`Systemverwaltung --> Im-/Export --> Reports --> Neuer Report`
+Erstellen Sie einen neuen Report über :menuselection:`Systemverwaltung --> Im-/Export --> Reporting --> Neuer Report`
 
 Entity
     Die sog. Entity legt das zugrunde liegende Datenbankobjekt für den Report fest, dies sollte immer die Haupttabelle
@@ -227,3 +227,28 @@ Mit einem Workflow verknüpfen
 
 Mit dem Befehl "Workflow mit Bedingungen anlegen" erstellen Sie mit einem Klick einen Workflow mit dem Sie den Report
 noch genauer begrenzen können. Legen Sie hierzu einfach im erzeugten Report eine neue Aktion mit Bedingungen an.
+
+
+Beispiel: Artikelliste für die Bestandskontrolle
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Öffnen Sie :menuselection:`Systemverwaltung --> Im-/Export --> Reporting`
+und legen Sie einen Report für Artikel an. Wählen Sie die
+Artikel-Entity und fügen Sie Spalten für Artikelnummer, Titel
+und Lagerbestand hinzu. Filtern Sie bei Bedarf nur aktive
+Artikel oder die gewünschte Gruppe.
+
+Verwenden Sie die vorhandenen Filteroperatoren. Mit
+„Kleiner gleich oder nicht definiert“ können auch Datensätze
+berücksichtigt werden, bei denen der entsprechende Wert fehlt.
+Wählen Sie diese Variante nur, wenn fehlende Werte tatsächlich
+zum gewünschten Ergebnis gehören.
+
+Prüfen Sie die entstehende Datei auf Spalten, Anzahl der
+Datensätze und Zahlenformat. Das Feld
+:guilabel:`Letzte Generierung am` hilft nachzuvollziehen,
+wann ein Report zuletzt erzeugt wurde.
+
+Bei automatischen Exporten prüfen Sie zusätzlich den
+Zeitpunkt der Erstellung und der Übertragung. Ein alter
+Report enthält möglicherweise nicht den aktuellen Bestand.
