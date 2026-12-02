@@ -1,5 +1,5 @@
 Buchhaltung und Kreditorenverwaltung
-###################################
+####################################
 
 In Warexo können Sie Ausgangsrechnungen und deren Zahlungseingänge
 verwalten, Eingangsrechnungen und Verbindlichkeiten erfassen und

@@ -104,7 +104,7 @@ Maßnahmentabelle
 
 
 Teilretouren und Artikel ohne Lagerverwaltung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Ein Kunde hat drei Stück gekauft und sendet ein Stück zurück. Übernehmen
 Sie nur das tatsächlich retournierte Stück in die zurückgesandten Artikel.
@@ -124,7 +124,7 @@ gesamte Set vollständig zurückgegeben wurde. Erfassen Sie erforderliche
 Seriennummern, Chargen oder MHD auch bei der Retoure.
 
 Gutschrift und Erstattung kontrollieren
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Bei einer Maßnahme mit Gutschrift überprüfen Sie die entstandene
 Rechnungskorrektur im Auftrag. Falls Retourenkosten abgezogen werden,

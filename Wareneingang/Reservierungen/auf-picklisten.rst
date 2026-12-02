@@ -14,7 +14,7 @@ kommissioniert oder gelöscht wird.
     Inventuren und blockieren den Versand des Auftrags.
 
 Offene Picklisten prüfen
-~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Wenn ein Artikel für eine andere Pickliste reserviert ist, suchen Sie
 die betreffende Pickliste über ihre Nummer in

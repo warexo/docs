@@ -1,5 +1,5 @@
 Elektronische Rechnungen (XRechnung)
-###################################
+####################################
 
 Mit dem Plugin :guilabel:`XRechnung` können Sie Rechnungen und
 Rechnungskorrekturen als XML-Dokument ausgeben. Neben dem bisherigen
@@ -18,7 +18,7 @@ dem Server benötigt. Die veralteten SMTP-Felder des Plugins sollen
 nicht ausgefüllt werden.
 
 Kundendaten für die E-Rechnung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Öffnen Sie den Empfänger in :menuselection:`Kunden --> Kundenliste`.
 Das aktive Plugin stellt folgende zusätzliche Kundenfelder bereit:

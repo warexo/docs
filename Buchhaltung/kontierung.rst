@@ -1,5 +1,5 @@
 Kontenrahmen, Buchungen und Kostenstellen
-########################################
+#########################################
 
 Diese Bereiche dienen zur Vorbereitung der buchhalterischen Auswertung
 und der Verwendung von Konten in Warexo. Stimmen Sie Kontierung und
@@ -44,7 +44,7 @@ auswerten, verwenden Sie eine Kostenstelle pro Filiale und
 hinterlegen sie bei der zugehörigen Verbindlichkeit.
 
 Buchungsdaten weitergeben
-~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Verwenden Sie für die konfigurierte DATEV-Übergabe die Anleitung
 :doc:`/Plugins/datev`. Prüfen Sie vor dem Übertragen den Zeitraum,

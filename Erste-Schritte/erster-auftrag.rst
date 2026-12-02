@@ -7,7 +7,7 @@ eingerichtet. Ein Kunde bestellt zwei Stück. Die Schritte zeigen, welche
 Warexo-Datensätze bei der Bearbeitung entstehen.
 
 Angebot und Auftrag anlegen
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 #. Erstellen Sie unter :menuselection:`Kunden --> Kundenliste` mit
    :guilabel:`Neuer Kunde` einen Kunden oder verwenden Sie einen vorhandenen
@@ -28,7 +28,7 @@ Der physische Bestand ist zunächst weiterhin zehn Stück, zwei davon sind
 für den Auftrag vorgesehen.
 
 Zahlung prüfen und Ware zusammenstellen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Prüfen Sie im Auftrag den Zahlungsstatus und die mit dem Kunden vereinbarten
 Zahlungsbedingungen. Bei Vorkasse sollten Sie den tatsächlichen

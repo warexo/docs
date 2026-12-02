@@ -1,5 +1,5 @@
 Verbindlichkeiten und Eingangsrechnungen
-#######################################
+########################################
 
 Verbindlichkeiten erfassen Beträge, die Sie einem Gläubiger schulden.
 Dazu können beispielsweise Rechnungen für einen Wareneinkauf oder

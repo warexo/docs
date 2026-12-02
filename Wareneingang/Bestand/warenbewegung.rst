@@ -1,5 +1,5 @@
 Warenbewegungen nachvollziehen
-#############################
+##############################
 
 Öffnen Sie :menuselection:`Wareneingang --> Bestand --> Warenbewegung`,
 wenn Sie wissen möchten, warum sich der Bestand eines Artikels verändert

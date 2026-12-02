@@ -55,7 +55,7 @@ Freigabe wird sie auf einen regulären Regalplatz umgebucht; andernfalls
 bleibt sie separiert oder wird ausgebucht.
 
 Bestand, verfügbarer Bestand und Reservierung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Der physische Bestand ist die eingebuchte Ware. Eine
 :doc:`Bestellreservierung <../Reservierungen/in-bestellungen>` bindet

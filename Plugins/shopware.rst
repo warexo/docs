@@ -8,7 +8,7 @@ werden. Die Verbindung richten Sie unter
 ein.
 
 Verbindung einrichten
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
 
 Tragen Sie die :guilabel:`Shop URL` und die Zugangsdaten der Shopware-Integration
 ein. Wählen Sie anschließend den :guilabel:`Standard Verkaufskanal` aus. Mit
@@ -71,7 +71,7 @@ Sie nach dem Speichern keinen Wert im Shop sehen, prüfen Sie zuerst die beiden
 technischen Feldnamen und ob das Shopware-Extrafeld vorhanden ist.
 
 Ein reguläres Shopware-Feld zuordnen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Für :guilabel:`Feld Mapping` ist die Schreibweise ähnlich. Dieses Beispiel
 überträgt ein eigenes Warexo-Feld als SEO-Titel eines Artikels::

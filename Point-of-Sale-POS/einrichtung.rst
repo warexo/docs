@@ -46,7 +46,7 @@ Rufen Sie den Login Bildschirm der Warenwirtschaft mit dem Browser des gewünsch
 Klicken Sie auf den Button :guilabel:`POS` und geben Sie die Bedienernummer und POS Pin des gewünschten Benutzers ein.
 
 Einrichting der TSE
-~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
 
 -  Kopieren Sie die Dateien <WAWIListener-Ordner>\tsesdk\64bit\WormAPI.dll und <WAWIListener-Ordner>\tsesdk\64bit\WormAPIJni.dll ins Verzeichnis <WAWIListener-Ordner> (oder <WAWIListener-Ordner>\tsesdk\32bit\WormAPI.dll und <WAWIListener-Ordner>\tsesdk\32bit\WormAPIJni.dll falls die Kasse aufhängt)
 -  Stecken Sie den TSE-Stick in eine USB-Anschluss ein (keine USB-Hubs verwenden!)

@@ -82,7 +82,7 @@ Details: :doc:`/Artikelpflege/produkte/stamm`,
 :doc:`/Wareneingang/Bestand/inventuren`.
 
 Vertriebskanal anbinden
-~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
 
 Wenn Sie Warexo mit einem Shop oder Marktplatz verbinden, richten Sie unter
 :menuselection:`Systemverwaltung --> Schnittstellen --> Plugins` das

@@ -22,7 +22,7 @@ Details zu den Plugins und Einstellungen finden Sie unter
 :doc:`/Plugins/rechnungen-mahnwesen`.
 
 Offenen Betrag prüfen
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
 
 Gehen Sie vor einer Mahnung in den betreffenden Auftrag und
 kontrollieren Sie das Rechnungsdatum, Zahlungsziel und die

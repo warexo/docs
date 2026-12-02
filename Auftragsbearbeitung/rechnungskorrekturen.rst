@@ -1,5 +1,5 @@
 Rechnungskorrekturen
-###################
+####################
 
 Eine Rechnungskorrektur gehört zu einem bestehenden Auftrag. Verwenden
 Sie sie, wenn Sie dem Kunden einen Teil des berechneten Betrags
@@ -59,7 +59,7 @@ die Erstattung bereits erledigt hat. Stimmen Sie den angezeigten
 Erstattungsbetrag mit dem tatsächlichen Geldfluss ab.
 
 Rechnungskorrektur stornieren
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Bei einer fehlerhaften Rechnungskorrektur prüfen Sie im Widget
 :guilabel:`Bestelldetails`, ob die zugehörige Storno-Aktion verfügbar

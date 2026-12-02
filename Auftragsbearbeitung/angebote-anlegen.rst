@@ -228,7 +228,7 @@ Verwenden Sie die Schaltfläche :guilabel:`Festschreibung aufheben` um das Angeb
 
 
 Vor dem Umwandeln in einen Auftrag
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Prüfen Sie Menge und Preise, Rechnungs- und Lieferadresse sowie Zahlungs-
 und Versandbedingungen. Das Angebot ist die Grundlage der späteren

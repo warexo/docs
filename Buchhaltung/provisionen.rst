@@ -7,7 +7,7 @@ Person oder ein anderes Unternehmen abzuführen. In Warexo stehen
 dafür unterschiedliche Bereiche zur Verfügung.
 
 Vermittlerprovisionen
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
 
 Im Angebot können Sie den Vermittler und die vereinbarte Provision
 hinterlegen. Die aus den Verkäufen entstandenen Provisionen finden

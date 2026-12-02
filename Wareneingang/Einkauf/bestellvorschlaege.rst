@@ -102,7 +102,7 @@ Prüfen Sie bei abweichenden Vorschlägen zuerst diese Mandantenoptionen,
 bevor Sie Mindestbestand oder Meldebestand verändern.
 
 Vom Vorschlag bis zum Wareneingang
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Beispiel: Sie benötigen zehn Stück eines Artikels, haben noch vier
 verfügbare Stück auf Lager und bereits zwei beim Lieferanten bestellt.
