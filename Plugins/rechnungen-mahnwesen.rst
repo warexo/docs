@@ -64,3 +64,6 @@ Textbaustein  "Zweite Mahnung"
 
 Textbaustein  "Dritte Mahnung"
 
+
+
+Den Ablauf aus Sicht der Auftragsbearbeitung finden Sie unter :doc:`/Buchhaltung/mahnwesen`.

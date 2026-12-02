@@ -84,7 +84,7 @@ Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Techni
 - [x] Ersteinrichtung und erster Auftrag
 - [x] Lager und Einkauf
 - [x] Auftragsbearbeitung, Picklisten und Versand
-- [ ] Rechnungen und Buchhaltung
+- [x] Rechnungen und Buchhaltung
 - [ ] Automatisierung und Administration
 - [ ] Schnittstellen und Plugins
 - [ ] Artikelstammdaten, Import und Reporting
