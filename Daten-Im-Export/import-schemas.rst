@@ -49,6 +49,17 @@ L-Shop Bestandsimport
 Bestellpositionen
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-CSV-Import für den Widget "CSV-Datei importieren" im Angebotsformular
+Das neu erstellte Schema ist für das Widget
+:guilabel:`CSV-Datei importieren` im Angebotsformular vorgesehen.
+Es ordnet Artikel anhand ihrer Artikelnummer zu.
 
-Das frühere Schema liegt nicht mehr als Download vor. Die benötigten Ausgangsdaten und Hinweise zur Konfiguration finden Sie unter :doc:`import-beispiele`.
+:download:`CSV-Import-Schema herunterladen </_static/imports/angebotspositionen.json>`
+
+:download:`Beispieldatei herunterladen </_static/imports/beispiel-angebotspositionen.csv>`
+
+Importieren Sie das Schema in Warexo und prüfen Sie dessen Einstellungen,
+bevor Sie es aktivieren. Die neue Vorlage ist anhand des Quellcodes erstellt,
+nicht in einer Installation getestet. Den Ablauf und die Auswirkungen
+auf Preise finden Sie unter :doc:`/Auftragsbearbeitung/angebotspositionen-csv`.
+
+Das ursprüngliche Schema ist nicht mehr verfügbar.

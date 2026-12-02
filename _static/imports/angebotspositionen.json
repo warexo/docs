@@ -1,0 +1,44 @@
+{
+  "id": "a0115bfa-f23a-454d-a6b3-533f71b6d183",
+  "title": "Angebotspositionen aus CSV",
+  "active": false,
+  "use_upload": true,
+  "download_data": false,
+  "only_update": false,
+  "import_type": 0,
+  "replace_foreign_items": 0,
+  "purge_data": false,
+  "table_name": "offerItem",
+  "csv_delimiter": ";",
+  "csv_enclosure": "\"",
+  "csv_encoding": "UTF-8",
+  "primary_key_field": "Sku",
+  "items_per_call": 5000,
+  "fields": [
+    {
+      "id": "d03aa14f-4237-4cb5-a281-d09b3ed6096b",
+      "sort": 10,
+      "csv_name": "Artikelnummer",
+      "wawi_name": "Sku",
+      "import_mode": 0
+    },
+    {
+      "id": "99badab2-3307-4703-8070-e53d7590364d",
+      "sort": 20,
+      "csv_name": "Artikelnummer",
+      "wawi_name": "Product",
+      "import_mode": 0,
+      "collection_key_field": "sku"
+    },
+    {
+      "id": "3258e28a-2551-4555-81cf-8a9b47a3090e",
+      "sort": 30,
+      "csv_name": "Menge",
+      "wawi_name": "Quantity",
+      "import_mode": 0
+    }
+  ],
+  "variation_fields": [],
+  "import_mode": 0,
+  "groups": []
+}

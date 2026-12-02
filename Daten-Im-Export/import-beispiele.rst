@@ -61,6 +61,12 @@ fertiges Warexo-Import-Schema. Für die Bearbeitung bereits
 vorhandener Aufträge ist insbesondere zu prüfen, ob
 Positionen neu angelegt, ergänzt oder ersetzt werden sollen.
 
+Wenn sich alle Positionen auf ein einzelnes bereits
+angelegtes Angebot beziehen, verwenden Sie stattdessen
+das Widget :guilabel:`CSV-Datei importieren`. Ein passendes
+Schema und die Anleitung finden Sie unter
+:doc:`/Auftragsbearbeitung/angebotspositionen-csv`.
+
 Weitere Importmöglichkeiten
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 

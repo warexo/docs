@@ -243,3 +243,6 @@ Preis- oder Mengenkorrekturen stehen die dafür vorgesehenen
 
 Für häufig verwendete Aktionen bei der Angebotserfassung
 können Sie :doc:`/Plugins/tastatur-shortcuts` einrichten.
+
+Für vorbereitete Artikellisten siehe
+:doc:`angebotspositionen-csv`.

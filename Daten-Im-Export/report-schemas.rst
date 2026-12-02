@@ -56,9 +56,31 @@ Exportiert CSV Daten die im Facebook importiert werden können.
 Newsletter-Abonnenten
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Exportiert alle Newsletter-Abonnenten aus dem Oxid-Shop (Double-Opt-In)
+Das frühere Report-Schema für Newsletter-Anmeldungen aus
+dem Oxid-Shop steht nicht mehr als Download bereit.
 
-Das frühere Report-Schema steht nicht mehr als Download bereit. Die für Ihre Shop-Anbindung benötigten Felder müssen im Report konfiguriert werden.
+Für die in Warexo vorhandene Newsletter-Gruppe lässt sich
+folgender Report einrichten:
+
+#. Legen Sie einen :doc:`Report <reporting>` für Kunden
+   (Entity Customer) an.
+#. Wählen Sie als Spalten etwa ``CustomerNumber`` und ``Email``.
+#. Fügen Sie eine Bedingung hinzu. Wählen Sie das Feld
+   ``Groups.ForeignId`` mit dem Operator für Gleichheit
+   und dem Wert ``oxidnewsletter``. Wählen Sie
+   :guilabel:`Mindestens ein Element`, da ein Kunde mehreren
+   Gruppen angehören kann.
+#. Prüfen Sie die Ergebnisliste anhand eines bekannten
+   Kunden mit und eines Kunden ohne Newsletter-Gruppe.
+
+Der Oxid-Kundenimport übernimmt diese Gruppenzugehörigkeit
+und entfernt die Zuordnung, wenn die Gruppe im Shop nicht
+mehr vorhanden ist. Der Report zeigt deshalb nur den
+zuletzt synchronisierten Gruppenstand. Er enthält keinen
+Zeitpunkt der Anmeldung und ersetzt keinen Nachweis einer
+wirksamen Einwilligung oder eines Double-Opt-in. Für diese
+Angaben benötigen Sie die Daten des Shops bzw. Ihres
+Newsletter-Systems.
 
 Artikelexport für Webgains
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

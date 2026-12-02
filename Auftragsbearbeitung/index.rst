@@ -6,6 +6,7 @@ Auftragsbearbeitung
    :maxdepth: 2
 
    angebote-anlegen
+   angebotspositionen-csv
    auftraege-bearbeiten
    picklisten
    einkaufslisten
