@@ -153,3 +153,45 @@ Attribute
 
 Wählen Sie die gewünschten Attribute für den Artikel,
 für gewählte Attribute erscheint ein Eingabefeld für den Wert
+
+Mehrere Artikel gemeinsam pflegen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Markieren Sie in :menuselection:`Produkte --> Produktliste`
+die betroffenen Artikel. Unter den Aktionen für die
+ausgewählten Zeilen stehen unter anderem folgende
+Funktionen zur Verfügung:
+
+:guilabel:`Kategorie zuweisen`
+    Fügt den Artikeln die ausgewählte Kategorie hinzu,
+    ohne deren bisherige Kategorien zu entfernen.
+:guilabel:`Kategorie entfernen`
+    Entfernt die Zuordnung zur ausgewählten Kategorie.
+:guilabel:`Feldwert setzen`
+    Setzt ein ausgewähltes Datenfeld oder Extrafeld auf
+    den angegebenen Wert. Prüfen Sie auch die Auswahl
+    für die Bearbeitung der Varianten. Je nach Auswahl
+    bezieht sich die Änderung nur auf den Artikel, auf
+    seine Blattvarianten oder auf alle Untervarianten.
+    Für einen leeren Feldwert ist die Eingabe ``[~]`` vorgesehen.
+
+Prüfen Sie die Zeilenauswahl, den Feldwert und den
+Variantenumfang, bevor Sie die Aktion ausführen.
+Die Änderung betrifft die Artikelstammdaten. Kontrollieren
+Sie danach die Daten des Artikels und bei Bedarf den
+Exportstatus des Vertriebskanals.
+
+Versandbezogene Angaben
+~~~~~~~~~~~~~~~~~~~~~~~
+
+Neben Gewicht, Abmessungen, Ursprungsland und Zolltarifnummer
+enthält der Artikel ein eigenes Formular :guilabel:`Gefahrgut`.
+Verwenden Sie es nur für tatsächlich entsprechend eingestufte
+Artikel und übernehmen Sie die fachlich bestätigten Angaben
+aus Ihren Produktunterlagen. Unter anderem lassen sich
+Gefahrgutklasse, Gefahrgut UN-Nummer und ADR-Verpackungsart
+hinterlegen.
+
+Ob eine Sendung vom vorgesehenen Versanddienstleister
+angenommen werden kann, ist unabhängig von der Eingabe in
+Warexo zu klären. Siehe :doc:`/Versand/label`.

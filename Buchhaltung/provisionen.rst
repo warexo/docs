@@ -6,6 +6,35 @@ Kommission ist gegebenenfalls ein Anteil des Erlöses an eine andere
 Person oder ein anderes Unternehmen abzuführen. In Warexo stehen
 dafür unterschiedliche Bereiche zur Verfügung.
 
+Provisionen abrechnen
+~~~~~~~~~~~~~~~~~~~~~
+
+Das Plugin :guilabel:`Verbindlichkeiten und Provisionen`
+enthält Einstellungen für die Provisionsberechnung.
+Dazu gehören die Dauer der Wartefrist in Tagen,
+der früheste zu berücksichtigende Bestellzeitpunkt,
+weitere Mandanten für die Abrechnung und die
+Aufschlüsselung einzelner Verkäufe in Verbindlichkeiten.
+Prüfen Sie auch die Netto-Einstellung und gegebenenfalls
+die Standard-Provisionsformel.
+
+Unter :menuselection:`Kreditorenverwaltung --> Provision --> Provisionen`
+werden Verkäufe von Artikeln mit zugeordnetem
+Marktplatzbenutzer oder Kommissionär aufgeführt.
+
+#. Prüfen Sie bei den abzurechnenden Positionen den
+   Auftragsstatus, Zahlungseingang, Versand und bereits
+   angelegte Verbindlichkeiten.
+#. Markieren Sie die Positionen und verwenden Sie
+   :guilabel:`Verbindlichkeiten erstellen`. Warexo
+   prüft, ob die Positionen abgerechnet werden können.
+#. Prüfen Sie die erzeugten Verbindlichkeiten pro
+   Empfänger und die angewendeten Provisionskonditionen.
+   Die Verbindlichkeit ist noch keine Auszahlung.
+
+Die weitere Bearbeitung ist unter :doc:`verbindlichkeiten`
+beschrieben.
+
 Vermittlerprovisionen
 ~~~~~~~~~~~~~~~~~~~~~
 

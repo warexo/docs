@@ -14,4 +14,5 @@ Unternehmens erst dann an, wenn Sie die jeweiligen Einstellungen verstanden habe
    :maxdepth: 2
 
    ersteinrichtung
+   dashboard
    erster-auftrag
