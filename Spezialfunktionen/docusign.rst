@@ -11,7 +11,10 @@ Einrichtung
 und wählen Sie :guilabel:`DocuSign`. Die Konfiguration enthält
 unter anderem :guilabel:`Account Id`,
 :guilabel:`Integration Key`, :guilabel:`Secret Key` und den
-Live-Modus.
+Live-Modus. Für die Webhook-Konfiguration stehen
+:guilabel:`Webhook User` und :guilabel:`Webhook Password`
+zur Verfügung. Im Plugin werden die Callback- und
+Webhook-URL für Ihre Installation angezeigt.
 
 Die Plugin-Oberfläche bietet die Aktion
 :guilabel:`DocuSign-App authorisieren`. Führen Sie bei
@@ -22,7 +25,12 @@ Dokumente bearbeiten
 ~~~~~~~~~~~~~~~~~~~~
 
 Die konkrete Dokumentenausgabe hängt von den eingerichteten
-Vorlagen und der DocuSign-Anbindung ab. Vor der Übertragung
+Vorlagen und der DocuSign-Anbindung ab. Für die Integration
+sind Funktionen zum Versenden, erneuten Versenden und
+Zurückziehen von Dokumenten vorhanden. Die zugehörigen
+Aktionen können installationsabhängig bereitgestellt sein;
+es gibt hierfür keinen allgemein verfügbaren Standardbutton
+in jedem Warexo-Datensatz. Vor der Übertragung
 prüfen Sie das Dokument, den Empfänger und den zugehörigen
 Warexo-Datensatz.
 

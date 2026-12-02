@@ -39,6 +39,28 @@ nicht in jedem Fall dieselbe Aktion wie eine Überweisung bei Ihrer
 Bank. Prüfen Sie den tatsächlich ausgeführten Geldfluss, bevor
 Sie die Verbindlichkeit als erledigt betrachten.
 
+Überweisungsdatei erstellen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Für Verbindlichkeiten mit der vorgesehenen
+Überweisungs-Zahlungsart steht in der Liste die Aktion
+:guilabel:`SEPA-Datei herunterladen` zur Verfügung.
+
+#. Wählen Sie ausschließlich die zu bezahlenden
+   Verbindlichkeiten aus.
+#. Kontrollieren Sie, ob Eingangsrechnungs- oder
+   Gutschriftsnummer sowie Kontoinhaber, IBAN und BIC
+   vollständig sind.
+#. Laden Sie die XML-Datei herunter und prüfen Sie
+   diese vor der Weiterverarbeitung bei Ihrer Bank.
+
+Warexo verwendet für die Datei die Summe der
+Verbindlichkeit. Bei bereits geleisteten Teilzahlungen
+muss der zu überweisende Restbetrag deshalb gesondert
+geprüft werden. Die heruntergeladene Datei löst für
+sich noch keine Zahlung aus und bestätigt keinen
+erfolgreichen Geldtransfer.
+
 Eingangsrechnungen und Gutschriften finden
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
