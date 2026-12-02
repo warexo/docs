@@ -40,10 +40,10 @@ Zahlungsziel
     Zahlungsziel in Tagen für diese Zahlungsart
 
 Zahlungsgebühr für Händler (Fest/%)
-    ...
+    Fester oder prozentualer Gebührenanteil für den Zahlungseingang, der in der Zahlungsbuchung berücksichtigt werden kann.
 
 Stornogebühr für Händler (Fest/%)
-    ...
+    Fester oder prozentualer Gebührenanteil bei Erstattungen.
 
 Ausgeschlossene Mandanten
     Nicht verfügbar in diesen Mandanten
@@ -70,7 +70,7 @@ Ausschließliche Produkte
     Nur verfügbar wenn ausschließlich diese Artikel gewählt wurden
 
 Payment processing link
-    ...
+    Basisadresse für Zahlungsseiten, sofern der gewählte Handler diese Funktion unterstützt. Für die Einrichtung muss die Adresse zur vorgesehenen Integration passen.
 
 Langbeschreibung
     Beschreibung der Zahlungsart für Kunden in den Vertriebskanälen (wenn verfügbar)

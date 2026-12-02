@@ -63,7 +63,7 @@ Service Menü
 
 Kassenbericht erstellen
     Exportiert die Bestellungen und öffnet das Kassenzählprotokoll - der Bediener muss nun die Kasse zählen und die Bestände eintragen.
-    Dieser Vorgang ist in Deutschland gesetzlich vorgeschrieben und muss jeden Abend vor Kassenschluss durchgeführt werden.
+    Führen Sie den Tagesabschluss nach dem vorgesehenen Ablauf unter :doc:`taeglicher-ablauf` durch.
 
 Druckfunktionen
     Erlaubt es die Kassen- und Tagesberichte und verschiedene Protokolle des Vortags zu drucken.
@@ -141,7 +141,7 @@ die Kasse öffnet sich und Sie können dem Kunden sein mögliches Rückgeld übe
 
 
 Gutscheine und Guthabenkarten
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Ein Gutschein und ein Kunden-Guthaben können unterschiedliche
 Zahlungs- bzw. Rabattvorgänge sein. Wählen Sie die für den

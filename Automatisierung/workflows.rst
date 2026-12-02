@@ -25,7 +25,7 @@ Eine Übersicht der Ereignisse und Aktionsnamen finden Sie im
 :doc:`katalog`.
 
 Ausführungsreihenfolge
-~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Ein aktiver Workflow wird beim gewählten Ereignis ausgeführt, wenn
 seine Bedingungen zutreffen. Sind mehrere Workflows für dasselbe
@@ -68,7 +68,7 @@ Beispiele für den Arbeitsalltag
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Versand am Packtisch vorbereiten
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Wenn die Kommissionierung abgeschlossen ist, sollen ein Versandlabel
 und die Rechnung bereitstehen.
@@ -129,7 +129,7 @@ Ware, um einen realen Fehlbestand zu verdecken. Klären Sie stattdessen
 den Bestand und den vorgesehenen Prozess.
 
 Wenn ein Workflow nicht wie erwartet läuft
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Prüfen Sie zuerst, ob das Ereignis tatsächlich eingetreten ist,
 der Workflow aktiv ist und für den richtigen Mandanten gilt.

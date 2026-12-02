@@ -48,7 +48,7 @@ Die Preise des Materialartikels können frei definiert werden oder aus den Mater
 `Artikelpreis aus Materialien berechnen` direkt vererbt werden.
 
 .. Hint:: Materialartikel haben keinen eigenen Lagerbestand, der Bestand ergibt sich aus den einzelnen Materialien.
-    Der Lagerbestand wird immer aus dem Material mit dem niedrigsten Lagerbestand ermittelt.
+    Der berechnete Set-Bestand richtet sich nach der knappsten Komponente unter Berücksichtigung der benötigten Menge pro Set und der Bestandsregeln.
 
     Beim Picking der Artikel werden die einzelnen Materialien kommissioniert und dann zum eigentlichen Bundle zusammengesetzt.
 

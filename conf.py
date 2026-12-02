@@ -47,7 +47,7 @@ language = 'de'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+exclude_patterns = ['_build', '.venv', 'Thumbs.db', '.DS_Store']
 
 
 # -- Options for HTML output -------------------------------------------------
@@ -56,10 +56,9 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 # a list of builtin themes.
 #
 html_theme = "sphinx_rtd_theme"
+html_baseurl = 'https://docs.warexo.de/'
 
 html_theme_options = {
-    'canonical_url': 'https://docs.warexo.de/',
-    'display_version': False,
     'logo_only': True,
     'prev_next_buttons_location': 'bottom',
     'style_external_links': True,

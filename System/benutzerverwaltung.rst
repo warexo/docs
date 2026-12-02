@@ -98,7 +98,7 @@ wer sensible Aktionen wie Rückzahlungen, Änderungen an Workflows
 oder Benutzerverwaltung tatsächlich ausführen darf.
 
 Zwei-Faktor-Authentifizierung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Klicken Sie auf Ihren Benutzernamen in der oberen Leiste.
 Dort können Sie die Authentifizierung mit Google Authenticator

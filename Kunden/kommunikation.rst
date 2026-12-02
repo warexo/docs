@@ -1,5 +1,5 @@
 Kundenkommunikation und Textbausteine
-####################################
+#######################################
 
 Wiederkehrende Nachrichten können Sie als Textbausteine
 hinterlegen, damit nicht jeder Mitarbeiter dieselben

@@ -24,8 +24,8 @@ Lieferantenbestellungen
 | {{entity.vendorEMail}} - E-Mail-Adresse
 | {{entity.vendorContact}} - Ansprechpartner
 
-| **Rechnungsadresse
-  **\ {{entity.billingCompany}} - Firma
+| **Rechnungsadresse**
+| {{entity.billingCompany}} - Firma
 | {{entity.billingSalutation|trans}} - Anrede
 | {{entity.billingFirstName}} - Vorname
 | {{entity.billingLastName}} - Nachname
@@ -37,8 +37,8 @@ Lieferantenbestellungen
 | {{entity.billingPhone}} - Telefon
 | {{entity.billingFax}} - Fax
 
-| **Lieferadresse
-  **\ {{entity.shippingCompany}} - Firma
+| **Lieferadresse**
+| {{entity.shippingCompany}} - Firma
 | {{entity.shippingSalutation|trans}} - Anrede
 | {{entity.shippingFirstName}} - Vorname
 | {{entity.shippingLastName}} - Nachname
@@ -49,8 +49,8 @@ Lieferantenbestellungen
 | {{entity.shippingPhone}} - Telefon
 | {{entity.shippingFax}} - Fax
 
-| **Bestellpositionen
-  **\ {{item.quantity}} - Menge
+| **Bestellpositionen**
+| {{item.quantity}} - Menge
 | {{item.deliveredQuantity}} - gelieferte Menge
 | {{item.sort}} - Position
 | {{item.ean}} - EAN

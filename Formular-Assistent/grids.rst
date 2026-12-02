@@ -1,5 +1,5 @@
 Listen, Filter und Aktionen (Grids)
-##################################
+#####################################
 
 Ein Grid zeigt mehrere Datensätze und ermöglicht je nach
 Einrichtung deren Suche, Sortierung und Bearbeitung.
@@ -22,7 +22,7 @@ Ein Grid kann für verschiedene Zwecke eingeschränkt werden:
   Zeile oder eine Auswahl von Zeilen bereit.
 
 Beispiel: zusätzliche Spalte in der Auftragsliste
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Öffnen Sie die normale Auftragsliste. In den Grid-Ansichten können
 je nach Freigabe zusätzliche Spalten ausgewählt werden. Fügen Sie

@@ -230,7 +230,7 @@ noch genauer begrenzen können. Legen Sie hierzu einfach im erzeugten Report ein
 
 
 Beispiel: Artikelliste für die Bestandskontrolle
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Öffnen Sie :menuselection:`Systemverwaltung --> Im-/Export --> Reporting`
 und legen Sie einen Report für Artikel an. Wählen Sie die

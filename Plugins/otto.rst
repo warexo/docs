@@ -13,7 +13,7 @@ Legen Sie unter den Bestell- und Versandeinstellungen den
 Bestellnummernkreis und den Importbeginn fest.
 
 Artikel und Aufträge
-~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
 
 Ergänzen Sie die
 :doc:`OTTO-Einstellungen </Artikelpflege/produkte/vertriebskanaele/otto>`,

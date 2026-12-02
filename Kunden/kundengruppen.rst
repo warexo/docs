@@ -1,5 +1,5 @@
 Kundengruppen und Adressen
-#########################
+############################
 
 Kundengruppen helfen dabei, unterschiedliche Angebote
 oder Konditionen für Kundengruppen zu verwalten.

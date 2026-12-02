@@ -5,17 +5,13 @@ Als Kunde der Deutschen Post haben Sie die Möglichkeit Paketlabels direkt aus W
 bitte dass hierzu Zugänge zum Geschäftskundenportal notwendig sind. Sie erhalten diese Zugänge direkt von Ihrem
 zuständigen  Sachbearbeiter bei DHL.
 
-Via Geschäftskundenportal Benutzer erstellen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Geschäftskundenzugang
+~~~~~~~~~~~~~~~~~~~~~
 
-Melden Sie sich im `Geschäftskundenportal <https://www.dhl-geschaeftskundenportal.de>`__ mit den Zugangsdaten die Sie
-von DHL bekommen haben an. Fahren Sie im oberen rechten Menü über Ihren Namen und wählen Sie Benutzerverwaltung.
-Füllen Sie die persönlichen Daten aus und klicken Sie auf weiter. Erlauben Sie die Fähigkeiten Versenden (Intraship),
-Abholen, Retoure und Verfolgung, klicken Sie auf weiter. Folgen Sie den weiteren Einrichtungsschritten, im Normalfall
-sind keine weiteren Einstellungen notwendig. Für weitergehende Informationen wenden Sie sich bitte an den GKP Support.
-Am Ende der Installation werden die Zugangsdaten zu der in den persönlichen Daten hinterlegten E-Mail Adresse gesendet.
-Melden Sie sich an und legen Sie einen Benutzer an. Wir raten Ihnen dazu einen Systembenutzer anzulegen da das Passwort
-ansonsten alle 6 Monate geändert werden muss.
+Im DHL-Geschäftskundenportal benötigen Sie einen für die beabsichtigten
+Versand- und Retourenfunktionen berechtigten Zugang. Verwenden Sie die
+für Ihr Unternehmen und den vereinbarten API-Zugang vorgesehenen Daten.
+Die Benutzeranlage und Freischaltung erfolgen über DHL.
 
 Plugin Einstellungen
 ~~~~~~~~~~~~~~~~~~~~
@@ -27,8 +23,9 @@ Live Modus
     Entwicklerzugang von DHL zur Verfügung stellen lassen. Normale GKP/Intraship Zugänge funktionieren nur im Live Modus.
 
 API-Version
-    Das Plugin unterstützt aktuell noch die alte GKP 1.0 Schnittstelle,
-    wir raten dazu immer mit der neuesten Version zu arbeiten.
+    In Warexo steht unter anderem die Auswahl REST API zur Verfügung.
+    Verwenden Sie die zum Vertrag und zur freigeschalteten Schnittstelle
+    passende Einstellung.
 
 Benutzer
     Tragen Sie hier hier Ihren GKP Benutzer ein.
@@ -44,7 +41,7 @@ Benutzer/Passwort/Portal-ID DHL Retouren
 
 Standardgewicht (kg)
     Legen Sie fest welches Gewicht als Standard verwendet wird wenn ein Artikel kein hinterlegtes Gewicht hat.
-    Das Gewicht eines Artikels muss mindestens 200g betragen, bei leichteren Artikeln hinterlegen Sie bitte mindestens einen Wert von 0,2.
+    Kontrollieren Sie vor der Beauftragung das tatsächliche Paketgewicht und die Anforderungen des Versandprodukts.
 
 Kunden E-Mail-Adresse nicht an DHL übergeben
     Entscheiden Sie ob die E-Mailadresse des Kunden an DHL übermittelt werden soll.

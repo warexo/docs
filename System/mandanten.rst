@@ -93,7 +93,7 @@ Bestandsbewertung
     Durchschnittstbewertung oder FiFo
 
 Kundennummern Maske
-    ...
+    Steuert die Vergabe neuer Kundennummern. Das Zeichen ``*`` steht bei der Ermittlung der nächsten Nummer für die automatische Fortschreibung. Stimmen Sie die Maske mit dem vorhandenen Nummernkreis ab.
 
 Bestellmails nicht automatisch senden
     Deaktiviert den automatischen Versand von Versand- und Auftragsbestätigung
@@ -241,8 +241,7 @@ Neue Mandantenoptionen
 :guilabel:`WMS Pickprofile`
     Einstellungen zur Auftragsauswahl im WMS.
     Siehe :doc:`/WMS/pickprofile`.
-:guilabel:`Rechnungssperre bis` und
-:guilabel:`Rechnungssperre bei twig-Bedingung`
+:guilabel:`Rechnungssperre bis` und :guilabel:`Rechnungssperre bei twig-Bedingung`
     Beschränken die Erstellung von Rechnungen.
     Siehe :doc:`/Auftragsbearbeitung/rechnungen`.
 :guilabel:`Suchindex für Grids`

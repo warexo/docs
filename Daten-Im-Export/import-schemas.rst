@@ -35,7 +35,7 @@ Erstellt Lagerplätze für ein bestimmtes Lager.
 Amazon Bestellimport
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Legt Angebote an aus einem Amazon Bestellbericht.
+Historisches Schema für Angebote aus einem Amazon-Bestellbericht. Für die aktuelle Schnittstelle siehe :doc:`/Plugins/amazon`.
 
 :download:`CSV Import Schema herunterladen </_static/imports/amazon.json>`
 
@@ -51,4 +51,4 @@ Bestellpositionen
 
 CSV-Import für den Widget "CSV-Datei importieren" im Angebotsformular
 
-:download:`CSV Import Schema herunterladen </_static/imports/Bestellpositionen.json>`
+Das frühere Schema liegt nicht mehr als Download vor. Die benötigten Ausgangsdaten und Hinweise zur Konfiguration finden Sie unter :doc:`import-beispiele`.

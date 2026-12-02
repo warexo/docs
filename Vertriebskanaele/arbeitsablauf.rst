@@ -1,5 +1,5 @@
 Vertriebskanal einrichten und betreiben
-######################################
+#########################################
 
 Legen Sie zuerst fest, welche Daten Warexo verwaltet und welche
 Informationen das Fremdsystem liefert. Ein in Warexo gepflegter

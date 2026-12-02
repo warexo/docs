@@ -3,7 +3,7 @@ Systemvoraussetzungen
 
 -  Apache2
 -  MariaDB 11+ / MySQL 5.7+ (andere Versionen können funktionieren, werden aber nicht offiziell unterstützt)
--  PHP 7.4
+-  PHP 7.4 für den hier dokumentierten Warexo-Anwendungsstand. Klären Sie die unterstützte Kombination für Ihre konkrete Version mit dem Support und verwenden Sie eine abgesicherte Betriebsumgebung.
 -  JSON
 -  ctype
 -  SOAP
@@ -27,12 +27,10 @@ Empfohlene Einstellungen
 -  iconv sollte aktiviert sein
 -  POSIX sollte aktiviert sein (nur für \*nix Systeme)
 -  Intl sollte installiert sein mit ICU 4+
--  APC 3.0.17+ (oder ein anderer opcode cache)
+-  Ein zur PHP-Version passender Opcode-Cache
 -  php.ini Einstellungen
 
    -  short_open_tag = Off
-   -  magic_quotes_gpc = Off
-   -  register_globals = Off
    -  session.auto_start = Off
 
 

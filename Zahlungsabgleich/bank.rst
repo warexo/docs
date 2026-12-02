@@ -1,5 +1,5 @@
 Bankumsätze importieren und zuordnen
-###################################
+######################################
 
 Öffnen Sie :menuselection:`Buchhaltung --> Zahlungsabgleich --> Bank`.
 Hier können Sie die Banktransaktionen kontrollieren.
@@ -24,7 +24,7 @@ das benötigte Mapping hängt vom Bankformat ab. Stimmen Sie
 die Spalten und Betragsvorzeichen vor einem Import ab.
 
 Zahlungseingänge prüfen
-~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Wählen Sie in der HBCI-Ansicht
 :menuselection:`Umsätze gegen prüfen --> Zahlungseingänge`.
@@ -44,7 +44,7 @@ eine andere Buchung oder einen noch nicht zuordenbaren
 Vorgang betrifft. Für Auszahlungen steht ein eigener Abgleich bereit.
 
 Falsche oder doppelte Zuordnungen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Prüfen Sie im Bankeintrag und im Auftrag, ob die Zahlung bereits
 zugeordnet wurde. Bei einer fehlerhaften Zuordnung verwenden

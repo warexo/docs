@@ -1,5 +1,5 @@
 Artikeltypen und Stammdaten im Alltag
-####################################
+#######################################
 
 Nicht jeder Artikel wird gleich verwaltet. Entscheiden Sie
 beim Anlegen, ob Sie einen einzelnen lagergeführten Artikel,

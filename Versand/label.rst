@@ -57,7 +57,7 @@ Dienstleister und Versandservice diese Waren befördert,
 muss vor der Beauftragung geklärt sein.
 
 Fehlgeschlagene Beauftragung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Prüfen Sie bei einer Meldung der Schnittstelle zunächst die
 Versandart, deren Service, Absenderdaten, Empfängeradresse,

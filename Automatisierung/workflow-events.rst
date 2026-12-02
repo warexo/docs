@@ -22,7 +22,7 @@ Controller
 Workflow verknüpfen
 ~~~~~~~~~~~~~~~~~~~
 
-Erstellen Sie einen neuen Workflow (siehe `Workflows <https://docs.warexo.de/automatisierung/workflows/>`__) und wählen Sie als Event das eben erstellte Workflow Event aus.
+Erstellen Sie einen neuen Workflow (siehe :doc:`Workflows </Automatisierung/workflows>`) und wählen Sie als Event das eben erstellte Workflow Event aus.
 Es erscheint unter seinem Titel in der Liste der Events. Legen Sie die gewünschten Aktionen und Bedingungen fest.
 
 Workflow Event auslösen

@@ -1,5 +1,5 @@
 Benutzerdefinierte API-Integrationen (Beta)
-##########################################
+#############################################
 
 Mit :guilabel:`Benutzerdef. API-Integrationen` können
 Administratoren eigene Vertriebskanäle an eine Fremdsystem-API

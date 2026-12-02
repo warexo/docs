@@ -50,7 +50,7 @@ können Sie zunächst ein
 :doc:`Extrafeld </Daten-Im-Export/extrafelder>` anlegen.
 
 Pflichtfelder und Rechte
-~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Felder können als :guilabel:`Pflichtfeld` gekennzeichnet werden.
 Über Validierungs-Ausdrücke und eigene Fehlermeldungen lässt sich

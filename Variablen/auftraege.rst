@@ -30,9 +30,9 @@ Aufträge / Rechnungen
 -  {{order.parentOrder}} - Hauptbestellung (bei Teillieferung)
 -  {{order.parentShippingOrder}} - Hauptlieferung (bei Sammellieferung)
 -  {{order.ordersToShip}} - Bestellungen in der Sammellieferung
--  `{{order.offer.vouchers}} - eingelöste Gutscheine <https://docs.warexo.de/gutscheine-2/>`__
+-  :doc:`{{order.offer.vouchers}} - eingelöste Gutscheine </Variablen/gutscheine-2>`
 -  {{order.offer.salevouchers}} - generierte Kaufgutscheine
--  `{{order.offer.agentCustomer}} - Vermittler <https://docs.warexo.de/kunden/>`__
+-  :doc:`{{order.offer.agentCustomer}} - Vermittler </Variablen/kunden>`
 -  {{order.offer.nettoMode}} - Netto-Modus (1/0)
 -  {{order.warehouse}} - Versandlager
 -  {{order.saleschannel}} - Vertriebskanal
@@ -97,7 +97,7 @@ Aufträge / Rechnungen
 -  {{item.storno}} - true, wenn Bestellposition storniert ist
 -  {{item.stornoPositionSum}} - gutgeschriebener Betrag
 -  {{item.stornoPositionText}} - Referenz
--  `{{item.product}} - Artikel <https://docs.warexo.de/twig-variablen-produkte/>`__
+-  :doc:`{{item.product}} - Artikel </Variablen/twig-variablen-produkte>`
 
 **Upload in Bestellposition**
 

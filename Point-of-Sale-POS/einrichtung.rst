@@ -8,7 +8,7 @@ Für das POS System müssen bestimmte Software Bestandteile auf dem Terminal vor
 Systemvoraussetzungen
 ~~~~~~~~~~~~~~~~~~~~~
 
--  Windows 7 oder Windows 10
+-  Windows-Umgebung, die mit der eingesetzten WAWIListener- und TSE-Version kompatibel ist. Verwenden Sie ein aktuell abgesichertes Kassenterminal.
 -  `Foxit Reader <https://www.foxitsoftware.com/de/products/pdf-reader/>`__
 -  :doc:`WAWIListener </Installation/wawilistener/>` installiert und konfiguriert
 
@@ -45,8 +45,8 @@ POS Login
 Rufen Sie den Login Bildschirm der Warenwirtschaft mit dem Browser des gewünschten Terminals auf.
 Klicken Sie auf den Button :guilabel:`POS` und geben Sie die Bedienernummer und POS Pin des gewünschten Benutzers ein.
 
-Einrichting der TSE
-~~~~~~~~~~~~~~~~~~~
+Einrichtung der TSE
+~~~~~~~~~~~~~~~~~~~~~
 
 -  Kopieren Sie die Dateien <WAWIListener-Ordner>\tsesdk\64bit\WormAPI.dll und <WAWIListener-Ordner>\tsesdk\64bit\WormAPIJni.dll ins Verzeichnis <WAWIListener-Ordner> (oder <WAWIListener-Ordner>\tsesdk\32bit\WormAPI.dll und <WAWIListener-Ordner>\tsesdk\32bit\WormAPIJni.dll falls die Kasse aufhängt)
 -  Stecken Sie den TSE-Stick in eine USB-Anschluss ein (keine USB-Hubs verwenden!)
@@ -56,11 +56,11 @@ Einrichting der TSE
    
    2. Hauptlaufwerk: Hautplaufwerk des TSE-Stick, z.B. E
    
-   3. PIN: 12345
+   3. PIN: die zu Ihrer TSE gehörige PIN
    
-   4. PUK: 123456
+   4. PUK: die zu Ihrer TSE gehörige PUK
    
-   5. Time-Admin-PIN: 98765
+   5. Time-Admin-PIN: die zu Ihrer TSE gehörige Admin-PIN
    
 -  Starten Sie den WAWIListener neu
 -  Aktualisieren Sie die Seite an der Kasse. Die TSE wird im WAWIListener automatisch konfiguriert.

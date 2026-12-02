@@ -42,8 +42,8 @@ Verwenden Sie dazu die CSV-Lagerbuchung unter
 den tatsächlich betroffenen Lagerplatz.
 Ein Bestandswert für eine Inventur ist etwas anderes als
 eine Bewegungsmenge: Soll ein Bestand von zwölf auf zehn
-korrigiert werden, ist die Differenz minus zwei, der neue
-Sollwert für die Bestandskorrektur aber zehn.
+korrigiert werden, ist die Differenz minus zwei, der erfasste
+Ist-Bestand in der Inventur aber zehn.
 
 Bestellpositionen importieren
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

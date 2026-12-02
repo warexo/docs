@@ -1,7 +1,6 @@
 Kassenbücher
 ############
 
-Nach § 146 Abgabenordnung (AO) und § 22 Umsatzsteuergesetz (UStG), sind Sie verpflichtet jeden einzelnen Umsatz aufzuzeichnen.
 Warexo bietet eine automatische Funktion zum erstellen der Kassenbücher für alle Kassenbewegungen die über das POS System getätigt worden sind.
 Sie müssen für jede Kasse ein Kassenbuch erstellen bevor Sie diese verwenden können.
 

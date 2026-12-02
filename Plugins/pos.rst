@@ -53,7 +53,7 @@ Bestellungen jede x Minuten in WAWI exportieren
     Gibt den Zeitabstand in Minuten an in dem die generierten Belege an die Warenwirtschaft gesendet werden
 
 Varianten nicht zusammen mit Stammartikel in POS exportieren
-    ...
+    Trennt beim Export die Varianten vom Stammartikel.
 
 Optionen in POS exportieren
     Exportiert :doc:`Artikeloptionen </Artikelpflege/optionen>` in die Kassen
@@ -93,10 +93,10 @@ Rabatt-Gutschein-Vorlage
     Bonvorlage für Rabattgutscheine
 
 Information zur Zahlung
-    ...
+    Textinformation für den Zahlungsvorgang an der Kasse.
 
 Vordefinierte Notizen
-    ...
+    Hinterlegte Texte für wiederkehrende Notizen zu Kassenvorgängen.
 
 Kundenadresse auf dem Beleg nicht anzeigen
     Zeigt auf Belegen die Kunden zugeordnet sind keine Adresse mit an
@@ -118,7 +118,7 @@ Performance: WebSql-Indizen verwenden
     Verbessert die Performance an der Kasse, experimentelle Funktion
 
 Artikel mit gleicher EAN beim Abscannen anzeigen
-    ...
+    Wenn mehrere Artikel dieselbe EAN besitzen, können diese bei einem Scan zur Auswahl angezeigt werden.
 
 Signatur auf dem Bon nicht anzeigen
     Blendet die TSE Signatur auf dem Kassenbon aus
@@ -142,7 +142,7 @@ Bestandsprüfung: Warnung beim Einlegen in den Warenkorb anzeigen, falls ein Art
     Warnt den Bediener beim Einlegen in den Warenkorb wenn ein Artikel lt. Bestand nicht auf Lager ist
 
 Kundendetails: Benutzerdef. Formular mit zusätzlichen Kundendaten
-    ...
+    Wählt ein angepasstes Formular für die Kundendetails an der Kasse aus.
 
 
 POS Einrichtung

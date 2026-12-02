@@ -1,7 +1,7 @@
 Kundenliste
 ########################
 
-Unter :menuselection:`Kunden --> Kundenliste` finden Sie eine Übersicht aller Kunden im System
+Unter :menuselection:`Kunden --> Kundenliste` finden Sie die Kundenstammdaten. Über :guilabel:`Neuer Kunde` legen Sie einen Kunden an. Prüfen Sie die Rechnungsanschrift, E-Mail-Adresse und gegebenenfalls weitere Lieferadressen, bevor Sie ein Angebot erstellen.
 
 Stammdaten
 ~~~~~~~~~~~~~
@@ -10,7 +10,7 @@ Gruppen
     Kundengruppen des Kunden
 
 Gesperrt
-    ...
+    Kennzeichnet einen gesperrten Kunden. Bei der Übernahme von Kontakten berücksichtigt Warexo diese Sperre.
 
 Kundennummer
     Eindeutige Nummer des Kunden
@@ -39,10 +39,10 @@ CC
     Schickt alle E-Mails zusätzlich an diese Adresse
 
 Email for contact
-    ...
+    Abweichende E-Mail-Adresse für die Kontaktkommunikation.
 
 Not send mails for employee contacts
-    ...
+    Unterdrückt Benachrichtigungen über Kontakte der zugeordneten Mitarbeiter an diesen Kunden.
 
 Letzter Kontakt
     Wann wurde die letzte Kontaktnachricht mit dem Kunden ausgetauscht
@@ -51,7 +51,7 @@ Notiz
     Interne Notiz zum Kunden
 
 Cross-Mandanten
-    ...
+    Weitere Mandanten, in denen der Kundenstamm verwendet werden kann.
 
 Rechnungsempfänger
     Abweichender Kunde der Rechnungen erhalten soll
@@ -64,7 +64,7 @@ Arbeitgeber
 Technische Betreuer
     Weitere Benutzer der die Tickets des Kundenkontos sehen und beantworten kann
 
-Addressen
+Adressen
     Weitere Lieferadressen
 
 Ansprechpartner

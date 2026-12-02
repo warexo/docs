@@ -29,7 +29,7 @@ Mapping in den Shops:
 - Shop B → ``/herren/t-shirts/``
 - Shop C → ``/sortiment/tops/``
 
-Platzhalter-Grafik (später ersetzen):
+Beispiel für die Zuordnung:
 
     Warexo-Kategorie „T-Shirts“
         → Shop A Kategorie

@@ -1,19 +1,20 @@
 eBay
 ####
 
-Mit dem eBay Plugin können Sie aus Ihren Produktdaten mit wenigen Klicks vollständige Angebot auf eBay erstellen.
+Mit dem eBay-Plugin übertragen Sie Angebote zu eBay und gleichen die Artikel- und Bestelldaten mit Warexo ab.
 
-Entwicklerkonto einrichten
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+Verkäuferkonto und App vorbereiten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Folgen Sie diesem Link und den Anweisungen von eBay um ein Entwicklerkonto zu erstellen:
+Für den Datenaustausch benötigen Sie ein eBay-Verkäuferkonto und die
+dafür autorisierte Schnittstellenanwendung. Verwenden Sie die
+Zugangsdaten aus dem für Ihr Konto vorgesehenen eBay-Entwicklerbereich.
 
-https://developer.ebay.com/base/membership/signin/default.aspx
+Die Bedingungen für die App-Freischaltung und die Anfragekontingente
+legt eBay fest. Prüfen Sie diese für Ihre konkrete Integration,
+bevor Sie große Artikelexporte oder regelmäßige Cronjobs einrichten.
 
-eBay Application erstellen
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Für den Einsatz der Schnittstelle müssen Sie ein sog. Keyset erstellen. Loggen Sie sich in Ihr Entwicklerkonto ein und klicken Sie auf "Create a keyset" um die benötigten Daten zu erhalten. Achten Sie darauf ein Keyset für die Production Umgebung anzulegen falls Sie mit dem Listen beginnen möchten. Für Tests erstellen Sie ein Sandbox Keyset und aktivieren Sie die Einstellung "Sandbox" in den Plugin Einstellungen.
+Plugin Einstellungen.
 
 .. attention:: Bitte beachten Sie das ein normales Keyset nur 5000 Anfragen pro Tag erlaubt, Warexo benötigt um ein
     neues Angebot zu erstellen oder zu aktualisieren je 2 Anfragen. Für den Cronjob um Bestellungen abzufragen je eine Anfrage.
@@ -30,11 +31,14 @@ Zugangsdaten
     -  Dev ID
     -  Cert ID
     -  User Token Application ID
+    -  App RuName (eBay Redirect URL name)
 
     Diese Daten erhalten Sie wie oben beschrieben über Ihren eBay Developer Account. Die User Token  Application ID
     finden Sie im Bereich User Tokens. Bitte achten Sie darauf den Token vollständig zu kopieren oder es kommt zu Authentifizierungsfehlern.
 
-    .. Hint:: Beantragen Sie bitte einen Auth'n'Auth Token
+    Verwenden Sie die zur eingerichteten API-Anwendung passende
+    Autorisierung. Prüfen Sie bei einer fehlgeschlagenen Autorisierung
+    die App-Zuordnung und die hinterlegten Zugangsdaten.
 
 Sandbox
     Aktivieren Sie diese Option wenn Sie Sandbox Zugangsdaten eingetragen haben um Ihre Listings vor dem Live Gang zu testen.
@@ -167,7 +171,7 @@ Bitte richten Sie die jeweiligen Cronjobs ein die Ihnen in den Plugin Einstellun
 (Bestellimport und Artikelexport) - jenachdem wie Sie den Cronjob konfigurieren werden Artikel exportiert und Aufträge importiert.
 
 Produktdatenabgleich und aktuelle Exporte
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Öffnen Sie :menuselection:`Produkte --> Verkaufskanäle --> eBay`, um
 den Status Ihrer Angebote und Fehler beim Export einzusehen.

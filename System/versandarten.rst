@@ -86,4 +86,4 @@ Versandkosten
     wird dieser Preis statt dem Preis der Versandart verwendet.
 
 Versandpakete
-    ...
+    Konfigurationsbereich für der Versandart zugeordnete Pakete. Die konkreten Paket- und Serviceangaben richten sich nach dem Versanddienstleister. Siehe :doc:`/Versand/label`.

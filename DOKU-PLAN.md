@@ -19,17 +19,14 @@ Der Abgleich in dieser Bestandsaufnahme beruht auf den beiden Repositories `ware
 
 ### Technische Doku-Schulden
 
-Der HTML-Build mit Sphinx und aktivierter Querverweisprüfung funktioniert,
-endet aber im strengen Modus wegen vorhandener Warnungen mit Fehlerstatus.
-Die WMS-Ergänzung erzeugt keine zusätzlichen Warnungsarten.
+Vor der Überarbeitung erzeugte der strenge Sphinx-Build Warnungen wegen fehlender Downloads, eines leeren Artikels, RST-Formatierung und veralteter Theme-Optionen. Die ursprünglichen Ursachen wurden im Rahmen der technischen Bereinigung bearbeitet.
 
 - Zwei Download-Dateien fehlen: `_static/imports/Bestellpositionen.json` und `_static/reports/Newsletterabonnenten-nach-Anmeldung.json`.
 - Die Seite `How-To/amazon-import.rst` hat keinen Titel und erzeugt Navigationswarnungen.
 - In Connector-, Shopware-, POS-, Release-Notes- und Lieferantenvariablen-Seiten gibt es RST-Formatierungsfehler. Ein API-Beispiel ist kein gültiges JSON.
 - Sphinx meldet veraltete beziehungsweise nicht unterstützte Theme-Optionen.
 
-Diese Punkte gehören in einen eigenen, kleinen Doku-Wartungsschritt.
-Danach sollte der strenge Build bei Änderungen verpflichtend laufen.
+Die fehlenden Dateien werden nicht durch erfundene Import- oder Reportschemas ersetzt. Die Downloadverweise wurden entfernt und der tatsächliche Verfügbarkeitsstand beschrieben. Für CSV-Importe stehen neue Beispieldateien bereit.
 
 ## Priorisierter Arbeitsvorrat
 
@@ -41,20 +38,20 @@ Welche Lücken im Alltag besonders häufig Probleme verursachen, sollten wir zus
 
 | Priorität | Bereich | Was fehlt oder geprüft werden muss | Ergebnis / Abnahme |
 | --- | --- | --- | --- |
-| P0 | WMS | Zugang, Scanner, Wareneingang, Ein-/Aus-/Umbuchung, Inventur, Artikelentnahme, Kommissionierung, Pickprofile | Grundanleitungen in `WMS/` erstellt; Abläufe auf einer Testinstallation nachstellen und Screenshots ergänzen |
-| P0 | Einstieg & Ersteinrichtung | Ersten Mandanten, Benutzer, Steuern, Zahlungs- und Versandarten, Lager, Artikel und Vertriebskanal einrichten | Durchgehende Anleitung bis zu einem vollständig abgewickelten Testauftrag |
+| P0 | WMS | Zugang, Scanner, Wareneingang, Ein-/Aus-/Umbuchung, Inventur, Artikelentnahme, Kommissionierung, Pickprofile | Grundanleitungen in `WMS/` erstellt; Abläufe mit der Implementierung abgleichen |
+| P0 | Einstieg & Ersteinrichtung | Ersten Mandanten, Benutzer, Steuern, Zahlungs- und Versandarten, Lager, Artikel und Vertriebskanal einrichten | Durchgehende Beispielanleitung bis zu einem vollständig abgewickelten Auftrag |
 | P0 | Picklisten und Versand | Pickliste erstellen, virtuell/physisch, Bestandsreservierung, Packboxen, Teilentnahme, Teillieferung, Versandlabel, Fehler bei Versand | Szenarien für Einzel-, Sammel- und Boxenkommissionierung; klare Trennung von WMS und Hauptoberfläche |
 | P0 | Lager und Einkauf | Lagerplatztypen, Reservierungen, Klärplätze, Standard-Lagerplätze, Meldebestand, Bestellvorschläge, offene Lieferantenbestellung, Überbuchung, Inventurkorrektur | Beispiele für 10 Stück mit Teilwareneingang, Umbuchung, Reservierung und Korrektur; Abgleich mit den 2026er Änderungen |
 | P0 | Angebote, Aufträge, Retouren | Bestehende Anleitungen überarbeiten; Auftragsstatus, Bezahlung, Aufteilung, Materialretouren, Storno, Erstattung, Rückbuchung, Aufgaben | Fallbeispiele vom Angebot bis zur Rechnung sowie Teilretoure und Storno; Auswirkungen auf Bestand und Zahlung erklären |
-| P0 | Rechnungen und E-Rechnung | Rechnungserstellung, Sperren, Korrekturen, Mahnungen, XRechnung (CII) und Kundenfelder; Zusammenhang mit DATEV | Testfälle für Rechnung, Rechnungskorrektur und E-Rechnung; keine unbelegte Aussage über rechtliche Konformität |
+| P0 | Rechnungen und E-Rechnung | Rechnungserstellung, Sperren, Korrekturen, Mahnungen, XRechnung (CII) und Kundenfelder; Zusammenhang mit DATEV | Anwendungsbeispiele für Rechnung, Rechnungskorrektur und E-Rechnung; keine unbelegte Aussage über rechtliche Konformität |
 | P1 | Automatisierung | Ereignisse und Aktionen sind nur auszugsweise beschrieben; Bedingungen, Twig-Kontext, Reihenfolge, Test und Fehlersuche fehlen | Katalog je Entität aus `Workflow*Service.php` und Ereignissen erstellen; mindestens drei nachvollziehbare Beispiele (Versand, Bestandsänderung, Benachrichtigung) |
 | P1 | Formular Assistent | Formulare, Widgets, Felder, Grids, Filter, Aktionen, WMS-Einbindung, Suchindex und benutzerdefinierte Tabellen | Anleitung zur Anpassung einer Liste und eines Formulars; Unterschiede zwischen Standard und mandantenspezifischer Konfiguration kenntlich machen |
-| P1 | Benutzer und Mandanten | Gruppen, Objektgruppen, Rechte, 2FA, Mandantenwechsel, Mandantenoptionen, Rollenbeispiele | Rechte für Lager, Verkauf und Buchhaltung mit nicht administrativen Testbenutzern prüfen; veraltete Feldbeschreibungen ersetzen |
+| P1 | Benutzer und Mandanten | Gruppen, Objektgruppen, Rechte, 2FA, Mandantenwechsel, Mandantenoptionen, Rollenbeispiele | Rechte für Lager, Verkauf und Buchhaltung am Berechtigungsmodell erklären; veraltete Feldbeschreibungen ersetzen |
 | P1 | Vertriebskanäle | Shopware/Amazon/eBay/OTTO/Kaufland aktualisieren; Mirakl, Shopify und eigene API-Vertriebskanäle prüfen; GPSR, Datenabgleich, Fehler, Auftragsimport, Bestandsexport | Für jede unterstützte Anbindung Voraussetzungen, Konfiguration, Datenfluss, erster Import/Export und typische Fehlermeldungen |
 | P1 | Zahlungsabgleich | Bank (HBCI, CAMT, CSV), PayPal, Klarna, Amazon Pay, Mollie, Stripe, PayOne; Zuordnung, Doppelzahlung, Erstattung | Beispiel zum Zuordnen einer Zahlung, Import einer Bankdatei und Korrigieren einer falschen Zuordnung |
 | P1 | Buchhaltung und Kreditorenverwaltung | Kontenrahmen, Kontenbuchungen, Kostenstellen, Verbindlichkeiten, Eingangsrechnungen, Gutschriften, Provisionen, Kommissionsverträge | Eigene Kapitel entsprechend den Menüs; Abgleich mit DATEV- und Rechnungsanleitungen |
 | P1 | Versanddienstleister | Bestehende DHL-/DPD-/GLS-/Hermes-Anleitungen aktualisieren; DHL Express, FedEx und UPS prüfen; Labelstorno, Retourenlabel, Zoll, Gefahrgut | Pro unterstütztem Dienstleister Einrichtung, erforderliche Daten, Labelerzeugung, Storno und bekannte Einschränkungen |
-| P1 | Systembetrieb | Versions- und Installationshinweise, Updates, Backups und Wiederherstellung, Hintergrundjobs, Crons, Druck und Mail, Listener, Protokolle | Installationsanleitung nachstellen, Support- und Wiederherstellungsablauf beschreiben; keine Zugangsdaten oder Kundendaten in Beispielen |
+| P1 | Systembetrieb | Versions- und Installationshinweise, Updates, Backups und Wiederherstellung, Hintergrundjobs, Crons, Druck und Mail, Listener, Protokolle | Installationsanleitung am vorhandenen Stand abgleichen, Support- und Wiederherstellungsablauf beschreiben; keine Zugangsdaten oder Kundendaten in Beispielen |
 | P1 | Artikelstamm | Varianten, Sets, Materialien, Medien, Preise, Lieferantenkonditionen, Seriennummern und MHD, EAN, Lizenzen | Artikeltypen mit konkreten Beispielen; Auswirkungen auf Verkauf, Lager und Exporte erläutern |
 | P1 | Datenimport und Reporting | CSV-Importe und Reports sind vorhanden, aber neue Schemas, Filter und konkrete Importfehler müssen geprüft werden | Beispieldateien für Artikel, Bestand und Bestellung; Abgleich der API-Aktionen mit dem aktuellen Stand, ohne vorhandene API-Referenz zu duplizieren |
 | P2 | Produktion | Menü „Produktionsaufträge“ und „Material-Picklisten“, Materialbedarf, Erfassung und Lagerfolgen | Beispielproduktion vom Materialbedarf bis zur Einbuchung des Endartikels |
@@ -89,7 +86,7 @@ Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Techni
 - [x] Schnittstellen und Plugins
 - [x] Artikelstammdaten, Import und Reporting
 - [x] P2-Funktionsbereiche
-- [ ] Navigation und bestehende Build-Warnungen
+- [x] Navigation und bestehende Build-Warnungen
 
 Die Überarbeitung erfolgt anhand des aktuellen Quellcodes und der bestehenden Dokumente. Nach Abstimmung gehören Anwendungstests, Testinstanzen und neue Screenshots nicht zum Auftrag. Offene fachliche Details werden hier vorgemerkt statt vermutet.
 
@@ -112,14 +109,41 @@ Die Überarbeitung erfolgt anhand des aktuellen Quellcodes und der bestehenden D
 - Sphinx-Build und interne Querverweise prüfen. Neue Warnungen beheben; bestehende separat erfassen.
 - Bedienabläufe an der aktuellen Implementierung prüfen. Versionsabhängige oder Beta-Funktionen ausdrücklich kennzeichnen.
 
-## Offene Prüfaufträge für WMS
+## Ergebnis nach Prioritäten
 
-- [ ] Login und Gruppen „WMS“ / „Nur WMS“ mit einem Nicht-Admin-Benutzer nachstellen.
-- [ ] Einen üblichen Tastatur-Barcodescanner mit Präfix und Suffix testen; Beispiele für Etikettendruck und unterstützte GS1-Formate ergänzen.
-- [ ] Lieferantenbestellung einschließlich Paketschaden, Foto, fehlender EAN, Teillieferung und Überbuchung durchspielen.
-- [ ] Standard-Lagerplätze und Klärplatzoptionen mit echter Bestandsreservierung prüfen.
-- [ ] Einzelinventur und laufende Gesamtinventur einschließlich Abbruch, Sperre und Abschluss testen.
-- [ ] Sammel- und Packboxkommissionierung, Teilentnahme, Versandbarcode, Fehlbestand und Workflow-Fehler nachstellen.
-- [ ] Beispiel-Pickprofil anhand einer Testkonfiguration verifizieren; komplexere DQL-/Twig-Varianten erst danach ergänzen.
-- [ ] WMS-Formulare (z. B. Angebotsformular Beta) und deren mandantenabhängige Einrichtung gesondert prüfen.
-- [ ] Screenshots der vier WMS-Hauptbereiche sowie der Scanner- und Buchungsabläufe aufnehmen.
+Alle drei Prioritätsstufen sind inhaltlich abgearbeitet. Die folgenden Seiten sind die zentralen Fundstellen der Umsetzung. Bestehende
+URLs sind erhalten geblieben.
+
+| Priorität | Arbeitsbereich | Ergebnis |
+| --- | --- | --- |
+| P0 | Einstieg | `Erste-Schritte/`: Einrichtung und erster vollständiger Auftrag |
+| P0 | WMS, Lager, Einkauf | `WMS/`: acht Seiten; überarbeitete Lagerhaltung, Warenbewegungen, Klärplätze, Bestellvorschläge, Teillieferungen von Lieferanten, Reservierungen |
+| P0 | Picklisten, Verkauf, Versand | `Auftragsbearbeitung/picklisten.rst`, überarbeitete Auftrags-, Retouren-, Teillieferungs- und Rechnungskorrekturanleitungen |
+| P0 | Rechnungen | `Auftragsbearbeitung/rechnungen.rst`, `Buchhaltung/xrechnung.rst`, `Buchhaltung/mahnwesen.rst` |
+| P1 | Automatisierung | `Automatisierung/`: Einrichtung, Bedingungen, Reihenfolge, drei Beispiele und Katalog der statisch definierten Ereignisse und Aktionen |
+| P1 | Formulare, Rechte, Mandanten | `Formular-Assistent/`, `System/benutzerverwaltung.rst`, Mandantenoptionen und WMS-Zugriff |
+| P1 | Kanäle und Versand | `Vertriebskanaele/`, `Versand/` sowie aktualisierte und neue Plugin-Anleitungen |
+| P1 | Zahlungsabgleich, Buchhaltung | `Zahlungsabgleich/`, `Buchhaltung/`: Bank, Anbieter, Kontierung, Verbindlichkeiten, Provisionen und Verträge |
+| P1 | Betrieb | `System/backups.rst`, `System/hintergrundjobs.rst`, Installation und Aktualisierung |
+| P1 | Artikel und Daten | Artikeltypen, Lizenzen, Materialien, Medien, Konditionen; CSV-Beispiele, Reporting und API-Aktionen |
+| P2 | Produktion und POS | `Produktion/` und überarbeitete POS-Abläufe einschließlich Guthaben |
+| P2 | Kunden und Spezialfunktionen | `Kunden/`, `Spezialfunktionen/`, Abonnements, Extranet, AI Prompts und DocuSign |
+
+## Nicht verifizierte Einzelheiten
+
+Der Auftrag war ausdrücklich auf die Dokumentation beschränkt. Es wurden keine
+Anwendungstests, Testinstallationen, neuen Bildschirmaufnahmen oder
+Änderungen am Anwendungscode vorgenommen. Die folgenden Punkte werden
+nicht als bereits getestete oder abschließend geklärte Bedienung ausgegeben:
+
+- Exakte unterstützte Scanner- und GS1-Varianten, kundenspezifische WMS-
+  Formulare und erweiterte Pickprofil-Konfigurationen.
+- Anbieterabhängige Freischaltung und Lizenzumfang einzelner Plugins;
+  aktuelle externe Zugangsdaten und Portalschritte, die von den lokalen
+  Warexo-Einstellungen nicht zuverlässig abgeleitet werden können.
+- Details komplexer DQL-/Twig-Konfigurationen für individuelle Formulare,
+  Vertriebskanal-Mappings und Suchindizes.
+- Spezifische Hardware-Kompatibilität von POS und der konkreten TSE-Version.
+- Die ursprünglichen fehlenden JSON-Schemadateien für Bestellpositionen und
+  Newsletter-Abonnenten sind weiterhin nicht vorhanden. Neue CSV-Beispiele
+  sind als Ausgangsdaten und nicht als fertige Schemas gekennzeichnet.

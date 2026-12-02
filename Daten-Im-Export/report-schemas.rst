@@ -58,7 +58,7 @@ Newsletter-Abonnenten
 
 Exportiert alle Newsletter-Abonnenten aus dem Oxid-Shop (Double-Opt-In)
 
-:download:`Report-Schema herunterladen </_static/reports/Newsletterabonnenten-nach-Anmeldung.json>`
+Das frühere Report-Schema steht nicht mehr als Download bereit. Die für Ihre Shop-Anbindung benötigten Felder müssen im Report konfiguriert werden.
 
 Artikelexport für Webgains
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

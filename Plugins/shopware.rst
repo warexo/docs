@@ -91,7 +91,7 @@ mit einem Artikel und prüfen Sie das Ergebnis in Shopware.
    Sie den bisherigen Inhalt auf, bevor Sie ihn ändern.
 
 Neue Funktionen der Shopware-Anbindung
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Neuere Versionen berücksichtigen zusätzliche Produktmedien,
 digitale Produkte, Cross-Selling für Zubehör und Restwertgutscheine.

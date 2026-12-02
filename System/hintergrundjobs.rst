@@ -1,5 +1,5 @@
 Hintergrundaufgaben, Druck und E-Mail
-####################################
+#######################################
 
 Warexo führt bestimmte Vorgänge im Hintergrund aus, beispielsweise
 das Drucken von Dokumenten, den Versand von E-Mails oder die
@@ -37,7 +37,7 @@ Ein vorhandener Druckjob ist kein Beleg dafür, dass der Drucker
 das Dokument physisch ausgegeben hat.
 
 E-Mail-Jobs und Maillog
-~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In :menuselection:`Systemverwaltung --> Hintergrund Jobs --> E-Mails`
 finden Sie die Einträge zur Hintergrundverarbeitung von E-Mails.

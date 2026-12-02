@@ -5,10 +5,10 @@ Version 2.1.31
 --------------
 
 ✨ Neue Funktionen
-=================
+===================
 
 🧩 Workflow & Automatisierung
-----------------------------
+------------------------------
 
 - Neue Workflow-Aktion: **Virtuelle Pickliste aktualisieren** (automatische Umwandlung bei ausreichendem Bestand)
 - Workflow-Aktion: **Lagerbuchung sofort exportieren**
