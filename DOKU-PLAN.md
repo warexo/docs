@@ -1,0 +1,125 @@
+# Warexo-Handbuch: Bestandsaufnahme und Arbeitsplan
+
+Stand: 2. Dezember 2026 · Interner Plan, kein Teil des veröffentlichten Handbuchs.
+
+## Ausgangslage
+
+Vor der WMS-Ergänzung bestand das Handbuch aus 134 RST-Dateien, davon 111 Inhaltsseiten ohne Index. Die API, Datenimporte, ausgewählte Plugins und Teile der Auftragsbearbeitung wurden zuletzt erweitert. Für andere Bereiche gibt es nur kurze Feldbeschreibungen oder einzelne Hinweise in den Release Notes.
+
+Der Abgleich in dieser Bestandsaufnahme beruht auf den beiden Repositories `warexo-docs` und `aggrowawi`. Maßgeblich sind das Hauptmenü in `src/Aggrosoft/WAWIBundle/Menu/Builder.php`, die Formular- und Serviceklassen, die WMS-Oberfläche und die Release Notes von März und November 2026. Eine vollständige Prüfung aller Mandantenoptionen, Plugins und kundenspezifischen Formulare steht noch aus.
+
+### Konkrete Schwachstellen
+
+- Vor dieser Ergänzung gab es keine zusammenhängende WMS-Anleitung. Die Release Notes erwähnten die Funktionen, erklärten aber nicht ihre Bedienung.
+- Das Handbuch beginnt mit einer alphabetisch durch das Sphinx-Glob sortierten Kapitelliste. Es fehlt ein Einstieg für jemanden, der gerade einen Mandanten eingerichtet hat und erstmals einen Auftrag abwickeln möchte.
+- Die Kapitel orientieren sich teils an Menübereichen, teils an Funktionen, teils an Plugins. Rechnungen liegen beispielsweise unter „Auftragsbearbeitung“, in der Oberfläche jedoch unter „Buchhaltung“.
+- Picklisten haben keinen eigenen Artikel. Die vorhandene Seite zu Kommissionierungsarten erklärt die Logistikverfahren, nicht das Anlegen und Bearbeiten von Picklisten in Warexo.
+- Die Seite `How-To/amazon-import.rst` besteht nur aus „weggefallen“. `Wareneingang/Bestand/warenbewegung.rst` umfasst nur 59 Wörter. Die Benutzerverwaltung kündigt eine Anleitung zu Widget-IDs an, die dort noch fehlt.
+- Neuere Funktionen wie der Formular Assistent, Produktionsaufträge, XRechnung (CII) und Mirakl sind ganz oder überwiegend in Release Notes oder technischen API-Texten beschrieben. Das reicht für die Einrichtung und tägliche Arbeit nicht aus.
+
+### Technische Doku-Schulden
+
+Der HTML-Build mit Sphinx und aktivierter Querverweisprüfung funktioniert,
+endet aber im strengen Modus wegen vorhandener Warnungen mit Fehlerstatus.
+Die WMS-Ergänzung erzeugt keine zusätzlichen Warnungsarten.
+
+- Zwei Download-Dateien fehlen: `_static/imports/Bestellpositionen.json` und `_static/reports/Newsletterabonnenten-nach-Anmeldung.json`.
+- Die Seite `How-To/amazon-import.rst` hat keinen Titel und erzeugt Navigationswarnungen.
+- In Connector-, Shopware-, POS-, Release-Notes- und Lieferantenvariablen-Seiten gibt es RST-Formatierungsfehler. Ein API-Beispiel ist kein gültiges JSON.
+- Sphinx meldet veraltete beziehungsweise nicht unterstützte Theme-Optionen.
+
+Diese Punkte gehören in einen eigenen, kleinen Doku-Wartungsschritt.
+Danach sollte der strenge Build bei Änderungen verpflichtend laufen.
+
+## Priorisierter Arbeitsvorrat
+
+P0: blockiert häufige Abläufe oder kann zu sachlich falschen Buchungen und Fehlkonfigurationen führen.
+P1: wichtig für Einrichtung, Administration und regelmäßige Arbeit.
+P2: ergänzende Referenz oder seltener genutzter Funktionsbereich.
+
+Welche Lücken im Alltag besonders häufig Probleme verursachen, sollten wir zusätzlich anhand der Supportfälle prüfen. Die Prioritäten beruhen vorerst auf dem Code- und Dokuabgleich.
+
+| Priorität | Bereich | Was fehlt oder geprüft werden muss | Ergebnis / Abnahme |
+| --- | --- | --- | --- |
+| P0 | WMS | Zugang, Scanner, Wareneingang, Ein-/Aus-/Umbuchung, Inventur, Artikelentnahme, Kommissionierung, Pickprofile | Grundanleitungen in `WMS/` erstellt; Abläufe auf einer Testinstallation nachstellen und Screenshots ergänzen |
+| P0 | Einstieg & Ersteinrichtung | Ersten Mandanten, Benutzer, Steuern, Zahlungs- und Versandarten, Lager, Artikel und Vertriebskanal einrichten | Durchgehende Anleitung bis zu einem vollständig abgewickelten Testauftrag |
+| P0 | Picklisten und Versand | Pickliste erstellen, virtuell/physisch, Bestandsreservierung, Packboxen, Teilentnahme, Teillieferung, Versandlabel, Fehler bei Versand | Szenarien für Einzel-, Sammel- und Boxenkommissionierung; klare Trennung von WMS und Hauptoberfläche |
+| P0 | Lager und Einkauf | Lagerplatztypen, Reservierungen, Klärplätze, Standard-Lagerplätze, Meldebestand, Bestellvorschläge, offene Lieferantenbestellung, Überbuchung, Inventurkorrektur | Beispiele für 10 Stück mit Teilwareneingang, Umbuchung, Reservierung und Korrektur; Abgleich mit den 2026er Änderungen |
+| P0 | Angebote, Aufträge, Retouren | Bestehende Anleitungen überarbeiten; Auftragsstatus, Bezahlung, Aufteilung, Materialretouren, Storno, Erstattung, Rückbuchung, Aufgaben | Fallbeispiele vom Angebot bis zur Rechnung sowie Teilretoure und Storno; Auswirkungen auf Bestand und Zahlung erklären |
+| P0 | Rechnungen und E-Rechnung | Rechnungserstellung, Sperren, Korrekturen, Mahnungen, XRechnung (CII) und Kundenfelder; Zusammenhang mit DATEV | Testfälle für Rechnung, Rechnungskorrektur und E-Rechnung; keine unbelegte Aussage über rechtliche Konformität |
+| P1 | Automatisierung | Ereignisse und Aktionen sind nur auszugsweise beschrieben; Bedingungen, Twig-Kontext, Reihenfolge, Test und Fehlersuche fehlen | Katalog je Entität aus `Workflow*Service.php` und Ereignissen erstellen; mindestens drei nachvollziehbare Beispiele (Versand, Bestandsänderung, Benachrichtigung) |
+| P1 | Formular Assistent | Formulare, Widgets, Felder, Grids, Filter, Aktionen, WMS-Einbindung, Suchindex und benutzerdefinierte Tabellen | Anleitung zur Anpassung einer Liste und eines Formulars; Unterschiede zwischen Standard und mandantenspezifischer Konfiguration kenntlich machen |
+| P1 | Benutzer und Mandanten | Gruppen, Objektgruppen, Rechte, 2FA, Mandantenwechsel, Mandantenoptionen, Rollenbeispiele | Rechte für Lager, Verkauf und Buchhaltung mit nicht administrativen Testbenutzern prüfen; veraltete Feldbeschreibungen ersetzen |
+| P1 | Vertriebskanäle | Shopware/Amazon/eBay/OTTO/Kaufland aktualisieren; Mirakl, Shopify und eigene API-Vertriebskanäle prüfen; GPSR, Datenabgleich, Fehler, Auftragsimport, Bestandsexport | Für jede unterstützte Anbindung Voraussetzungen, Konfiguration, Datenfluss, erster Import/Export und typische Fehlermeldungen |
+| P1 | Zahlungsabgleich | Bank (HBCI, CAMT, CSV), PayPal, Klarna, Amazon Pay, Mollie, Stripe, PayOne; Zuordnung, Doppelzahlung, Erstattung | Beispiel zum Zuordnen einer Zahlung, Import einer Bankdatei und Korrigieren einer falschen Zuordnung |
+| P1 | Buchhaltung und Kreditorenverwaltung | Kontenrahmen, Kontenbuchungen, Kostenstellen, Verbindlichkeiten, Eingangsrechnungen, Gutschriften, Provisionen, Kommissionsverträge | Eigene Kapitel entsprechend den Menüs; Abgleich mit DATEV- und Rechnungsanleitungen |
+| P1 | Versanddienstleister | Bestehende DHL-/DPD-/GLS-/Hermes-Anleitungen aktualisieren; DHL Express, FedEx und UPS prüfen; Labelstorno, Retourenlabel, Zoll, Gefahrgut | Pro unterstütztem Dienstleister Einrichtung, erforderliche Daten, Labelerzeugung, Storno und bekannte Einschränkungen |
+| P1 | Systembetrieb | Versions- und Installationshinweise, Updates, Backups und Wiederherstellung, Hintergrundjobs, Crons, Druck und Mail, Listener, Protokolle | Installationsanleitung nachstellen, Support- und Wiederherstellungsablauf beschreiben; keine Zugangsdaten oder Kundendaten in Beispielen |
+| P1 | Artikelstamm | Varianten, Sets, Materialien, Medien, Preise, Lieferantenkonditionen, Seriennummern und MHD, EAN, Lizenzen | Artikeltypen mit konkreten Beispielen; Auswirkungen auf Verkauf, Lager und Exporte erläutern |
+| P1 | Datenimport und Reporting | CSV-Importe und Reports sind vorhanden, aber neue Schemas, Filter und konkrete Importfehler müssen geprüft werden | Beispieldateien für Artikel, Bestand und Bestellung; Abgleich der API-Aktionen mit dem aktuellen Stand, ohne vorhandene API-Referenz zu duplizieren |
+| P2 | Produktion | Menü „Produktionsaufträge“ und „Material-Picklisten“, Materialbedarf, Erfassung und Lagerfolgen | Beispielproduktion vom Materialbedarf bis zur Einbuchung des Endartikels |
+| P2 | POS | Einrichtung und tägliche Verwendung aktualisieren, Gutscheine/Guthaben, Kassenberichte, Kassenbuch, aktuelle Zahlungsoptionen | Ein zusammenhängender Tagesablauf einschließlich Abschluss und Korrektur |
+| P2 | Kunden und Kommunikation | Kundengruppen, Adressen, Textbausteine, Mailprotokoll, Aufgaben/Ticketsystem, zusätzliche Kundenfelder | Anleitung für Kundendaten, E-Mail-Vorlagen und Verarbeitung von Rückfragen |
+| P2 | Spezialfunktionen | Abonnements aktualisieren, Guthabenkarten, Extranet, OpenAI-Prompts, DocuSign, Lizenzen und weitere optionale Plugins | Erst Verfügbarkeit und Lizenzumfang prüfen, dann je Funktion eine kurze praktische Anleitung |
+
+## Vorgeschlagene Navigation
+
+Die bisherigen URLs bleiben bestehen. Neue Einstiegsseiten und Querverweise ergänzen zunächst die bestehende Sphinx-Struktur. Bei einer späteren Umbenennung oder Verschiebung von Seiten müssen Weiterleitungen und externe Links geprüft werden.
+
+1. Erste Schritte: Ersteinrichtung, erster Artikel, erster Auftrag.
+2. Artikel und Vertrieb: Stammdaten, Preise, Shops und Marktplätze.
+3. Einkauf und Lager: Lieferanten, Wareneingang, Bestände, Inventur, WMS.
+4. Verkauf und Versand: Angebote, Aufträge, Picklisten, Versand, Retouren.
+5. Finanzen: Rechnungen, Zahlungsabgleich, Buchhaltung, DATEV.
+6. Weitere Arbeitsbereiche: POS, Produktion, Objekte und Kundenkommunikation.
+7. Administration und Automatisierung: Mandanten, Rechte, Formulare, Workflows, Dokumente, Systembetrieb.
+8. Entwickler-Referenz: API, Import-/Export-Schemas, Twig-Variablen und Integrationen.
+9. Hilfe und Änderungen: häufige Fehler, Release Notes, Kontakt.
+
+Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Technische Referenzen bleiben von den Schritt-für-Schritt-Anleitungen getrennt.
+
+## Bearbeitungsstand
+
+- [x] WMS-Grundanleitungen und Querverweise
+- [x] Ersteinrichtung und erster Auftrag
+- [ ] Lager und Einkauf
+- [ ] Auftragsbearbeitung, Picklisten und Versand
+- [ ] Rechnungen und Buchhaltung
+- [ ] Automatisierung und Administration
+- [ ] Schnittstellen und Plugins
+- [ ] Artikelstammdaten, Import und Reporting
+- [ ] P2-Funktionsbereiche
+- [ ] Navigation und bestehende Build-Warnungen
+
+Die Überarbeitung erfolgt anhand des aktuellen Quellcodes und der bestehenden Dokumente. Nach Abstimmung gehören Anwendungstests, Testinstanzen und neue Screenshots nicht zum Auftrag. Offene fachliche Details werden hier vorgemerkt statt vermutet.
+
+## Ablauf der Überarbeitung
+
+- **Erste Etappe:** WMS veröffentlichungsreif machen, P0-Lücken bei Picklisten, Lager, Auftragsabwicklung und E-Rechnung angehen. Die vorhandenen Texte jeweils am aktuellen Menü und am Quellcode prüfen.
+- **Zweite Etappe:** Ersteinrichtung und Navigation verbessern. Automatisierung, Formular Assistent und Administration so dokumentieren, dass ein Administrator sie selbst konfigurieren kann.
+- **Dritte Etappe:** Integrationsanleitungen und Buchhaltung ausbauen. Bei Plugins zuerst klären, welche aktuell unterstützt werden. Danach die P2-Themen abarbeiten.
+- **Dauerhaft:** Bei jeder neuen sichtbaren Funktion und jeder geänderten Bedienung die passende Handbuchseite ergänzen. Release Notes verlinken auf die Anleitung, statt deren einzige Fundstelle zu bleiben.
+
+## Prüfkriterien für jede neue oder überarbeitete Seite
+
+- Einstieg aus Sicht der Aufgabe: Was möchte der Leser erledigen und welche Voraussetzungen gelten?
+- Tatsächliche Bezeichnungen von Menüs, Feldern und Schaltflächen; Menüpfade in Sphinx mit `:menuselection:`.
+- Eine Anleitung, die bis zum Ergebnis führt, einschließlich der Auswirkungen einer Buchung, eines Versands oder einer Stornierung.
+- Sonderfälle und bekannte Einschränkungen dort erklären, wo sie im Ablauf auftreten. Bei unklarer Funktion keine Vermutungen als Bedienungsanleitung veröffentlichen.
+- Sachliche Sie-Anrede, kurze Absätze und Begriffe aus Warexo; Humanizer-DE als redaktioneller Schlussdurchgang, nicht als Quelle für fachliche Aussagen.
+- Screenshots dort ergänzen, wo die Orientierung im Formular schwierig ist. Nur Testdaten verwenden und Bilder bei Oberflächenänderungen aktualisieren.
+- Querverweise auf passende Voraussetzungen, Funktionen und Fehlerbehebung; keine doppelten Beschreibungen in mehreren Kapiteln.
+- Sphinx-Build und interne Querverweise prüfen. Neue Warnungen beheben; bestehende separat erfassen.
+- Bedienabläufe an der aktuellen Implementierung prüfen. Versionsabhängige oder Beta-Funktionen ausdrücklich kennzeichnen.
+
+## Offene Prüfaufträge für WMS
+
+- [ ] Login und Gruppen „WMS“ / „Nur WMS“ mit einem Nicht-Admin-Benutzer nachstellen.
+- [ ] Einen üblichen Tastatur-Barcodescanner mit Präfix und Suffix testen; Beispiele für Etikettendruck und unterstützte GS1-Formate ergänzen.
+- [ ] Lieferantenbestellung einschließlich Paketschaden, Foto, fehlender EAN, Teillieferung und Überbuchung durchspielen.
+- [ ] Standard-Lagerplätze und Klärplatzoptionen mit echter Bestandsreservierung prüfen.
+- [ ] Einzelinventur und laufende Gesamtinventur einschließlich Abbruch, Sperre und Abschluss testen.
+- [ ] Sammel- und Packboxkommissionierung, Teilentnahme, Versandbarcode, Fehlbestand und Workflow-Fehler nachstellen.
+- [ ] Beispiel-Pickprofil anhand einer Testkonfiguration verifizieren; komplexere DQL-/Twig-Varianten erst danach ergänzen.
+- [ ] WMS-Formulare (z. B. Angebotsformular Beta) und deren mandantenabhängige Einrichtung gesondert prüfen.
+- [ ] Screenshots der vier WMS-Hauptbereiche sowie der Scanner- und Buchungsabläufe aufnehmen.
