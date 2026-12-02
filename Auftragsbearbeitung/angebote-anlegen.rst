@@ -225,3 +225,17 @@ Festschreibung
 Sobald zum zugehörigen Auftrag eine Rechnung erstellt wurde wird das Angebot festgeschrieben.
 Angebote die festgeschrieben wurden können nicht mehr bearbeitet werden.
 Verwenden Sie die Schaltfläche :guilabel:`Festschreibung aufheben` um das Angebot wieder bearbeiten zu können.
+
+
+Vor dem Umwandeln in einen Auftrag
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Prüfen Sie Menge und Preise, Rechnungs- und Lieferadresse sowie Zahlungs-
+und Versandbedingungen. Das Angebot ist die Grundlage der späteren
+Auftragsbearbeitung. Alternativpositionen, interne Notizen und
+Mindest-MHD-Angaben können den weiteren Ablauf beeinflussen.
+
+Sobald ein Auftrag angelegt und eine Rechnung erstellt wurde, vermeiden
+Sie Änderungen am zugrunde liegenden Angebot. Für nachträgliche
+Preis- oder Mengenkorrekturen stehen die dafür vorgesehenen
+:doc:`rechnungskorrekturen` und :doc:`retouren` zur Verfügung.

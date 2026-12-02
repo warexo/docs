@@ -1,131 +1,112 @@
 Aufträge bearbeiten
 ###################
 
-.. attention:: Um mit Warexo optimal arbeiten zu können empfehlen wir Ihnen für Ihre Produkte die Lagerhaltung zu aktivieren und eine Inventur durchzuführen bevor Sie Aufträge abarbeiten. Ohne diese Schritte kann es zu falschen oder unübersichtlichen Lagerbeständen im System kommen.
+Unter :menuselection:`Auftragsverwaltung --> Aufträge` arbeiten Sie
+Bestellungen aus Shops und Marktplätzen sowie manuell angelegte
+Aufträge ab. Jeder Auftrag hat ein zugrunde liegendes Angebot.
 
-Die Auftragsbearbeitung erfolgt in 4 einfachen Schritten, Sie können entweder einzelne Aufträge oder mehrere Aufträge gleichzeitig bearbeiten.
+Bevor Sie einen Auftrag kommissionieren, sollten Artikel, Lagerplätze
+und Bestände korrekt eingerichtet sein. Andernfalls wissen Sie bei
+der Entnahme nicht zuverlässig, wo die Ware liegt. Für die Einrichtung
+siehe :doc:`/Erste-Schritte/ersteinrichtung`.
 
-Artikel aus dem Lager holen (Picking)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Auftragsdaten und Zahlung prüfen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. Hint:: Damit eine Pickliste erstellt werden kann muss mindestens ein Artikel aus dem Auftrag mit aktivierter Lagerhaltung vorhanden sein.
-          Wenn Sie die Lagerhaltung nicht verwenden möchten verwenden Sie bitte das Dokument Packliste und überspringen die Kommissionierung.
+Öffnen Sie den Auftrag und prüfen Sie Rechnungs- und Lieferadresse,
+Bestellpositionen, Versandart, Zahlungsart und Gesamtbetrag.
+Beachten Sie vorhandene Aufgaben, interne Hinweise und Kundennotizen.
 
-          Weitere Informationen zu den Kommissionierungsarten finden Sie unter  :doc:`Kommissionierungsarten </Auftragsbearbeitung/kommissionierungsarten>`
+Der Bestellstatus kann für Ihre eigenen Arbeitsabläufe verwendet werden.
+Die Zahlungs- und Versandinformationen zeigen dagegen, ob die
+entsprechenden Vorgänge bereits abgeschlossen sind. Ein gesetzter
+Bestellstatus ersetzt weder eine tatsächliche Zahlung noch den Versand.
 
-Einzelkommissionierung
-^^^^^^^^^^^^^^^^^^^^^^
+Im Bereich :guilabel:`Zahlungen` erfassen oder kontrollieren Sie
+Zahlungseingänge. Bei einer angebundenen Zahlungsart können Daten
+automatisch aus der Schnittstelle übernommen werden. Prüfen Sie den
+noch offenen Betrag; bei einer bereits eingegangenen Teilzahlung darf
+der Auftrag nicht nochmals mit dem Gesamtbetrag als bezahlt erfasst
+werden.
 
-Diese Methode erzeugt eine einzelne Pickliste pro Auftrag
+Unter :guilabel:`Bestellung verwalten` kann ein Auftrag ohne separate
+Zahlungsbuchungen als bezahlt markiert werden. Wenn bereits Zahlungen
+vorhanden sind, erfassen Sie stattdessen den entsprechenden Zahlungseingang.
+Hierfür können gesonderte Rechte für die Zahlungsart erforderlich sein.
 
--  Öffnen Sie den gewünschten Auftrag über die Auftragsliste, Sie finden die Auftragsliste im Menüpunkt :menuselection:`Auftragsverwaltung --> Aufträge`
--  Wählen Sie den Menüpunkt :menuselection:`Dokumente --> Pickliste --> Drucken` oder  :menuselection:`Dokumente --> Pickliste --> Herunterladen` wir empfehlen den direkten Druck
+Artikel kommissionieren
+~~~~~~~~~~~~~~~~~~~~~~~
 
-Sammelkommissionierung
-^^^^^^^^^^^^^^^^^^^^^^
- 
-Diese Methode erzeugt eine Pickliste für beliebig viele Aufträge
+Mit :doc:`picklisten` planen Sie die Entnahme lagergeführter Artikel.
+Wählen Sie je nach Menge und Arbeitsweise eine Einzel-,
+Sammel- oder Boxenkommissionierung.
 
--  Öffnen Sie die Auftragsliste, Sie finden die Auftragsliste im Menüpunkt :menuselection:`Auftragsverwaltung --> Aufträge`
--  Markieren Sie die |check-square| Checkbox bei den gewünschten Aufträgen
--  Starten Sie den Druck über :menuselection:`Ausgewählte Zeilen --> Picklisten drucken`
+#. Erzeugen Sie die Pickliste für den Auftrag bzw. für mehrere Aufträge.
+#. Entnehmen Sie die Artikel an den angegebenen Lagerplätzen.
+#. Öffnen Sie im Auftrag oder der Pickliste die
+   :guilabel:`Kommissionierung` und erfassen Sie die Artikel.
+#. Kontrollieren Sie die Menge pro Bestellung. Wenn erforderlich,
+   geben Sie die Seriennummer, Charge und das MHD an.
+#. Schließen Sie die Kommissionierung ab.
 
-.. DANGER:: Es kann vorkommen dass nicht alle Artikel eines Auftrags auf Lager sind, in diesem Fall kann für den entsprechenden Auftrag keine Pickliste erstellt werden und Sie erhalten eine Fehlermeldung. Korrigieren Sie in diesem Fall zunächst den Lagerbestand über eine Inventur. Wenn Sie stets darauf achten alle Lagerbewegungen über das System zu vollziehen sollten solche Meldungen nur im seltensten Fall vorkommen.
+Wenn ein Auftrag keine Artikel mit aktiver Lagerverwaltung besitzt,
+benötigen Sie für ihn keine lagerbezogene Pickliste. Sie können die
+Packliste als Arbeitsgrundlage verwenden.
 
-Die Pickliste(n) werden nun ausgedruckt, auf der Pickliste befinden sich folgende Informationen:
-
--  Nummer der Pickliste
--  Bestellnummern - alle Bestellnummern der Artikel auf dieser Pickliste
--  Barcode
--  Auftragsbearbeiter - wenn zugewiesen
--  Mandant - zugehöriger Mandant
--  Datum - Erstelldatum der Pickliste
--  Liste der Artikel mit benötigter Anzahl, wegeoptimiertem Lagerort zur Abholung, Artikelnummer, Bezeichnung und EAN oder Seriennummer / MHD
-
-Nehmen Sie nun die Pickliste(n) und holen Sie nacheinander alle Artikel aus dem Lager
-
-Rollende Kommissionierung
-^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Analog zur Sammelkommissionierung, jedoch muss darauf geachtet werden dass die Artikel in die Packbox die auf der Pickliste
-angegeben ist eingelegt werden.
-
-.. Hint:: Warexo ordnet Bestellungen nicht automatisch zu einer Packbox zu. Sie müssen einen Workflow erstellen der die Zuordnung vornimmt (z.B. Event: Pickliste erstellt, Aktion: Packbox zuweisen)
-
-
-Kommissionierung
-~~~~~~~~~~~~~~~~
-
-Sie können die abgeholte Ware nun Auftrag für Auftrag abarbeiten oder die Ware zuerst verpacken, 
-wie Sie den Prozess gestalten ist abhängig von Ihren Präferenzen.
-
-Sammelkommissionierung
-^^^^^^^^^^^^^^^^^^^^^^
-
-Scannen Sie den Barcode auf der Pickliste oder rufen Sie die Pickliste über den Menüpunkt :menuselection:`Auftragsverwaltung --> Picklisten` 
-auf und klicken auf die Schaltfläche :guilabel:`Kommissionierung`
-
-In beiden Fällen öffnet sich der Bildschirm zum verpacken der Ware. In diesem Bildschirm sehen Sie eine Auflistung 
-aller Artikel und Bestellungen die zu dieser Pickliste gehören. 
-
-Scannen Sie nun Artikel für Artikel, in der Liste der Bestellungen werden diese nun zu den einzelnen Bestellungen zugeordnet.
-Alternativ können Sie auch die Schaltfläche :guilabel:`Hinzufügen` neben der jeweiligen Position verwenden.
-
-Legen Sie den Artikel nach dem Scannen in den zugehörigen Versandkarton, wir raten dazu die Kartons mit der Auftragsnummer 
-zu versehen wenn Sie mehrere Aufträge bearbeiten.
-
-Wenn Sie alle Artikel abgearbeitet haben erscheint eine Meldung und Sie können die Kommissionierung abschließen. 
-Wenn Ihnen kein Barcode Scanner zur Verfügung steht können Sie die einzelnen Artikel auch über die Schaltfläche "hinzufügen"
-zuordnen.
-
-Rollende Kommissionierung
-^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. Hint:: Es muss mindestens ein Lagerplatz als Boxenplatz deklariert sein um mit der rollenden Kommissionierung zu arbeiten.
-
-Analog zur Sammelkommissionierung, beim scannen wird jedoch angezeigt in welche Packbox der Artikel gelegt werden soll.
-Sollten Sie keinen Workflow angelegt haben um die Packboxen im vorhinein zuzuweisen wird automatisch versucht eine Box
-pro Bestellung zuzuweisen.
-
-Einzelkommissionierung
-^^^^^^^^^^^^^^^^^^^^^^^^
-
-Öffnen Sie den gewünschten Auftrag über die Auftragsliste, klicken Sie auf die Schaltfläche :guilabel:`Kommissionierung`
-
-Scannen Sie nun alle Artikel die zu diesem Auftrag gehören nach einander ein und legen diese in den Versandkarton. 
-
-Wenn alle Artikel gescannt wurden erscheint eine Meldung und Sie können die Kommissionierung abschließen. 
-Wenn Ihnen kein Barcode Scanner zur Verfügung steht können Sie die einzelnen Artikel auch über die Schaltfläche 
-:guilabel:`Hinzufügen` zuordnen.
+Für die Entnahme am mobilen Scanner und am Packtisch siehe
+:doc:`/WMS/kommissionierung`.
 
 Versand vorbereiten
 ~~~~~~~~~~~~~~~~~~~
 
-Dokumente drucken
-^^^^^^^^^^^^^^^^^
+Prüfen Sie beim Packen, ob alle für diesen Versand vorgesehenen Artikel
+im Paket liegen. Ermitteln Sie das tatsächliche Gewicht und kontrollieren
+Sie die Lieferadresse.
 
-Drucken Sie nun die für einzelnen Aufträge notwendigen Dokumente aus (Rechnung, Lieferschein, Paketlabel etc.)
-Sie können dies wieder entweder für einzelne Aufträge oder für mehrere Aufträge gleichzeitig tun. 
-Verwenden Sie hierzu die Einzelansicht der Aufträge oder die Massenbearbeitung, 
-der Vorgang ist analog zum Erstellen der Pickliste.
+Die benötigten Dokumente wie Rechnung und Lieferschein können Sie über
+:guilabel:`Dokumente` im Auftrag aufrufen. Ob ein Paketlabel über
+Warexo erzeugt werden kann, hängt von der gewählten Versandart und der
+eingerichteten :doc:`Versandschnittstelle </System/versandarten>` ab.
 
-Legen Sie die gewünschten Dokumente den einzelnen Paketen bei und legen Sie in den Warenausgang.
+Wenn nicht alle Artikel geliefert werden können, prüfen Sie die
+Möglichkeiten unter :doc:`teillieferungen`, bevor Sie den gesamten
+Auftrag als versendet markieren.
 
-Aufträge als versandt markieren
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Versand abschließen
+~~~~~~~~~~~~~~~~~~~
 
-.. attention:: Aufträge die nicht versendet werden verfälschen die reservierten Lagerbestände
+Wenn die Ware versandt wurde, wählen Sie :guilabel:`Versenden` im
+Auftrag. Die Aktion steht auch für ausgewählte Zeilen der Auftragsliste
+zur Verfügung.
 
-Um die Kunden über den Warenversand zu benachrichtigen und die reservierten Lagerbestände zu übertragen markieren 
-Sie nun die einzelnen Aufträge als versendet. 
+Dabei prüft Warexo, ob der Versand möglich ist. Unter anderem werden
+die erforderlichen Lagerbuchungen verarbeitet und der Versandstatus
+gesetzt. Abhängig von Ihrer Einrichtung können Versand-E-Mails,
+Meldungen an Marktplätze und weitere Workflow-Aktionen folgen.
 
-Auch hier können Sie mehrere oder einzelne Aufträge markieren.
+.. attention::
 
-Automatisierung
-~~~~~~~~~~~~~~~
+   Ein erstelltes Versandlabel bedeutet noch nicht, dass der Auftrag
+   versendet ist. Umgekehrt kann bei einem Abschluss im System eine
+   nachgelagerte Aktion fehlschlagen. Kontrollieren Sie das Versanddatum,
+   die Trackinginformationen und die Fehlermeldungen, bevor Sie
+   Dokumente oder Versandaktionen erneut auslösen.
 
-Alle Prozesse des Warenausgangs können über Workflows Voll- oder Teilautomatisiert werden, 
-da jedes Unternehmen seine eigenen Arbeitsabläufe und Methoden hat ist dieser Prozess im Standard nicht automatisiert. 
+Weitere Bearbeitung
+~~~~~~~~~~~~~~~~~~~
 
-Im Abschnitt :doc:`Workflows </Automatisierung/workflows>` des Handbuchs stehen Ihnen Beispiele und weitere Informationen zur Automatisierung zur Verfügung. 
-Wenn Sie Fragen zu diesem komplexen Thema haben sprechen Sie uns gerne an und wir unterstützen Sie.
+Teilen Sie Aufträge bei Bedarf auf, bevor eine Pickliste angelegt wird.
+Eine Geldkorrektur führen Sie über
+:doc:`rechnungskorrekturen` durch. Wenn der Kunde Ware zurücksendet,
+verwenden Sie die :doc:`retouren` und wählen die zutreffende
+Lagermaßnahme.
+
+Für Aufgaben oder Rückfragen zu einem Auftrag steht der Bereich
+:guilabel:`Aufgaben` zur Verfügung. Halten Sie dort fest, was vor der
+weiteren Bearbeitung noch erledigt werden muss. Den Verlauf von
+Bearbeitungen können Sie über die Auftragshistorie nachvollziehen.
+
+Regelmäßig wiederkehrende Aktionen lassen sich durch
+:doc:`/Automatisierung/workflows` automatisieren. Konfigurieren Sie
+die Ereignisse so, dass Dokumentenerzeugung, Kommissionierung und
+Versand zu Ihrem tatsächlichen Ablauf passen.

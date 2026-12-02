@@ -1,36 +1,74 @@
 Rechnungskorrekturen
-####################
+###################
 
-.. attention:: Warexo bietet derzeit keine Funktion um Endkunden Gutschriften zukommen zulassen, 
-               jede Endkunden-Gutschrift in Warexo bezieht sich auf einen Auftrag und ist somit eine Rechnungskorrektur. 
-               
-               **Legen Sie freie Gutschriften bitte in Ihrer FiBU Software an**
+Eine Rechnungskorrektur gehört zu einem bestehenden Auftrag. Verwenden
+Sie sie, wenn Sie dem Kunden einen Teil des berechneten Betrags
+gutschreiben, Positionen stornieren oder eine Retoure mit Gutschrift
+abrechnen möchten.
 
-Um Kunden Teile oder vollständige Positionen eines Auftrages zu erstatten bietet Warexo verschiedene Funktionen. 
-Da sich Rechnungskorrekturen immer auf einen Auftrag beziehen öffnen Sie bitte zunächst 
-den Auftrag :menuselection:`Auftragsverwaltung --> Aufträge`
+Eine Rechnungskorrektur, eine Erstattung des Geldes und eine
+Lagerbuchung sind verschiedene Vorgänge. Prüfen Sie nach einer
+Korrektur alle drei, soweit sie den jeweiligen Fall betreffen.
 
-Teilgutschrift
-~~~~~~~~~~~~~~
+Teilgutschrift für eine Position
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Wählen Sie in der Liste der Auftragspositionen die Schaltfläche :guilabel:`Aktion`
-geben Sie im Bereich Teilgutschrift den Brutto Betrag ein der gutgeschrieben werden soll 
-und klicken Sie auf :guilabel:`Gutschreiben` 
+Öffnen Sie den Auftrag unter :menuselection:`Auftragsverwaltung --> Aufträge`.
+Wählen Sie bei der gewünschten Auftragsposition :guilabel:`Aktion`.
+Im Bereich :guilabel:`Teilgutschrift` geben Sie den Bruttobetrag
+und gegebenenfalls eine Referenz ein. Wählen Sie :guilabel:`Gutschreiben`.
 
-Das System erzeugt nun automatisch eine Rechnungskorrektur, 
-je nach Einstellungen der Zahlungsart wird automatisch der Betrag an den Kunden gesendet.
+Beispiel: Ein Artikel kostet 20 Euro. Der Kunde behält ihn, erhält
+jedoch einen vereinbarten Preisnachlass von 5 Euro. Die Gutschrift
+beträgt 5 Euro, nicht die gesamte Artikelmenge. Eine Lagerbuchung
+ist dafür nicht erforderlich.
 
-Position stornieren
-~~~~~~~~~~~~~~~~~~~
+Abhängig von Zahlungsart und Einstellungen kann die Erstattung
+durch die Zahlungsschnittstelle erfolgen. Prüfen Sie vor einem
+manuellen Erstattungsversuch die bereits erfassten Zahlungen.
 
-Diese Funktion erzeugt eine vollständige Gutschrift einer Position und auch die entsprechende Rechnungskorrektur. 
-Die Funktion ist analog zur Teilgutschrift über den vollständigen Betrag der Position.
+Position oder Auftrag stornieren
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Auftrag stornieren
-~~~~~~~~~~~~~~~~~~
+Wenn eine ganze Position storniert werden soll, verwenden Sie die
+Storno-Aktion der Position. Soll der gesamte Auftrag storniert
+werden, verwenden Sie den entsprechenden Storno im Auftrag.
 
-Wenn Sie den vollständigen Auftrag stornieren werden alle Positionen und alle Gebühren vollständig an den Kunden erstattet. 
-Auch für diesen Vorgang wird eine Rechnungskorrektur über die vollständige Höhe des Auftragswertes erzeugt.
+Bei bereits versandter Ware müssen die erforderlichen Retouren
+abgeschlossen sein. POS-Aufträge können nicht auf diesem Weg
+storniert werden; verwenden Sie dafür die Kasse.
 
-.. DANGER:: Eine Stornierung kann nicht rückgängig gemacht werden! 
-            Hierfür muss das ursprüngliche Angebot kopiert und ein neuer Auftrag angelegt werden
+.. warning::
+
+   Ein stornierter Auftrag kann nicht einfach als unveränderter
+   Auftrag weitergeführt werden. Prüfen Sie vor der Aktion, welche
+   Positionen, Teillieferungen und Belege betroffen sind, sowie ob
+   eine tatsächliche Rücksendung noch aussteht.
+
+Erstattungsstatus
+~~~~~~~~~~~~~~~~~
+
+Nach einer Gutschrift zeigt das Zahlungswidget gegebenenfalls einen
+noch zu erstattenden Betrag. Welche Erstattungsfunktion angeboten
+wird, hängt von der Zahlungsart ab. Bei bestimmten Bank-Zahlungsarten
+steht ein SEPA-Download zur Verfügung, bei anderen Zahlungsarten
+kann eine Erstattung über die Schnittstelle ausgelöst werden.
+
+Überweisen Sie den Betrag nicht erneut, wenn die Schnittstelle
+die Erstattung bereits erledigt hat. Stimmen Sie den angezeigten
+Erstattungsbetrag mit dem tatsächlichen Geldfluss ab.
+
+Rechnungskorrektur stornieren
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bei einer fehlerhaften Rechnungskorrektur prüfen Sie im Widget
+:guilabel:`Bestelldetails`, ob die zugehörige Storno-Aktion verfügbar
+ist. Eine bereits gebuchte Retoure oder ausgeführte Rückzahlung
+erfordert eine gesonderte Klärung. Kontrollieren Sie danach den
+Auftrag, die Belege und die Zahlungsdaten.
+
+Die Übersicht der Rechnungskorrekturen erreichen Sie über
+:menuselection:`Buchhaltung --> Rechnungskorrekturen`. Dort können
+Sie Belege nach Zeitraum suchen und ausgeben.
+
+Für physische Rücksendungen siehe :doc:`retouren`.

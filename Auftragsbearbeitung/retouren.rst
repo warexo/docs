@@ -101,3 +101,53 @@ Maßnahmentabelle
 +----------------------------------------+----------+------------+----------+-----------------+
 | Entsorgung, sofortiger Umtausch        | |remove| |  |remove|  |  |check| |     |remove|    |
 +----------------------------------------+----------+------------+----------+-----------------+
+
+
+Teilretouren und Artikel ohne Lagerverwaltung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Ein Kunde hat drei Stück gekauft und sendet ein Stück zurück. Übernehmen
+Sie nur das tatsächlich retournierte Stück in die zurückgesandten Artikel.
+Wählen Sie den Retourengrund und die Maßnahme. Wenn die Ware wieder
+verkaufsfähig ist, verwenden Sie einen geeigneten Lagerplatz; beschädigte
+Ware gehört gegebenenfalls zunächst auf einen Klärplatz.
+
+Seit Version 2.1.40 ist bei Artikeln ohne aktive Lagerverwaltung
+standardmäßig eine Maßnahme ohne Lagerbuchung vorausgewählt.
+Wenn Sie bewusst eine Lagerbuchung wählen, kann dies die Lagerverwaltung
+für den Artikel aktivieren.
+
+Bei Set-Artikeln und Materialien kann die zurückgesandte Ware aus
+einzelnen Komponenten bestehen. Prüfen Sie die konkreten
+Retourenpositionen und Lagerplätze anstelle der Annahme, dass das
+gesamte Set vollständig zurückgegeben wurde. Erfassen Sie erforderliche
+Seriennummern, Chargen oder MHD auch bei der Retoure.
+
+Gutschrift und Erstattung kontrollieren
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bei einer Maßnahme mit Gutschrift überprüfen Sie die entstandene
+Rechnungskorrektur im Auftrag. Falls Retourenkosten abgezogen werden,
+prüfen Sie den korrigierten Betrag. Je nach Zahlungsart und
+Mandanteneinstellung erfolgt die Erstattung automatisch oder muss
+noch separat ausgelöst werden.
+
+Eine Rückzahlung ohne Lagerbuchung verändert den physischen Bestand
+nicht. Wenn die Ware tatsächlich zurückkommt, wählen Sie die passende
+Retourenmaßnahme.
+
+Retoure stornieren
+~~~~~~~~~~~~~~~~~~
+
+Öffnen Sie die betreffende Retoure unter
+:menuselection:`Auftragsverwaltung --> Retouren`. Die Aktion
+:guilabel:`Retoure stornieren` macht die zugehörigen Lagerbuchungen
+rückgängig und entfernt die Retourenpositionen. Eine bestehende
+Rechnungskorrektur wird dabei nicht automatisch storniert.
+
+Wenn bereits Erstattungen für einen Auftrag mit Rechnungskorrektur
+angelegt sind, kann Warexo die Stornierung der Retoure verweigern.
+Prüfen Sie dann zuerst die Erstattungen. Wenn die Retoure storniert
+wurde und eine Gutschrift vorliegt, prüfen Sie im Widget
+:guilabel:`Bestelldetails` die Möglichkeit, die Rechnungskorrektur
+separat zu stornieren.

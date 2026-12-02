@@ -7,6 +7,7 @@ Auftragsbearbeitung
 
    angebote-anlegen
    auftraege-bearbeiten
+   picklisten
    retouren
    teillieferungen
    rechnungen

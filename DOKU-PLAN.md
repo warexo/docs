@@ -83,7 +83,7 @@ Die häufigen Arbeitsabläufe haben Vorrang vor dem Umbau der Navigation. Techni
 - [x] WMS-Grundanleitungen und Querverweise
 - [x] Ersteinrichtung und erster Auftrag
 - [x] Lager und Einkauf
-- [ ] Auftragsbearbeitung, Picklisten und Versand
+- [x] Auftragsbearbeitung, Picklisten und Versand
 - [ ] Rechnungen und Buchhaltung
 - [ ] Automatisierung und Administration
 - [ ] Schnittstellen und Plugins
