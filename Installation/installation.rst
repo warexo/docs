@@ -5,18 +5,7 @@ Installation
 
 .. attention:: Bitte achten Sie genau darauf welche Teile von Warexo lesbar im Document Root ihres Servers liegen dürfen, wenn andere Ordner als der web Unterordner über das Internet aufrufbar sind ist das ein extremes Sicherheitsrisiko! Sollten Sie bedenken haben lässt sich Warexo natürlich auch auf einem Server in Ihrem Intranet ablegen.
 
-Die Installation von Warexo sollte durch einen technisch versierten Mitarbeiter erfolgen, bitte beachten Sie `die Systemanforderungen </handbuch/systemvoraussetzungen>`__ bevor Sie mit der Arbeit beginnen. Sollten Sie sich unsicher sein treten Sie mit uns in Kontakt, wir helfen Ihnen gerne bei der Einrichtung. Die Warnungen in dieser Anleitung beziehen sich auf eine Installation auf einen im Internet erreichbaren Server, für Intranet Server empfehlen wir trotzdem unserer Anleitung zu folgen.
-
-.. Hint:: Sie können die Pakete mit folgenden Befehlen automatisch herunterladen und entpacken
-
-.. code-block:: bash
-
-    wget "http://packages.aggrowawi.de/index.php?download=1&v1=latest" -O wawi.zip
-    wget "http://packages.aggrowawi.de/index.php?download=1&v1=latest&vendors=1" -O vendors.zip
-    unzip vendors.zip
-    unzip wawi.zip (replace vendor/twig/twig/lib/Twig/Lexer.php?: y eingeben)
-    rm wawi.zip
-    rm vendors.zip
+Die Installation von Warexo sollte durch einen technisch versierten Mitarbeiter erfolgen, bitte beachten Sie die :doc:`Systemvoraussetzungen <systemvoraussetzungen>` bevor Sie mit der Arbeit beginnen. Sollten Sie sich unsicher sein treten Sie mit uns in Kontakt, wir helfen Ihnen gerne bei der Einrichtung. Die Warnungen in dieser Anleitung beziehen sich auf eine Installation auf einen im Internet erreichbaren Server, für Intranet Server empfehlen wir trotzdem unserer Anleitung zu folgen.
 
 Daten herunterladen
 ~~~~~~~~~~~~~~~~~~~
@@ -43,12 +32,12 @@ Wir empfehlen für Warexo entweder eine vollständige oder eine Subdomain zu ver
 
 Rufen Sie folgende Adresse in Ihrem Browser auf:
 
-.. centered:: `<http://www.ihredomain.de/install.php>`_
+.. centered:: `<https://www.ihredomain.de/install.php>`_
 
 Es erscheint nun der Installationsassistent von Warexo - sollten Sie eine Fehlermeldung erhalten prüfen Sie bitte die Systemvoraussetzungen. 
 Folgen Sie nun den Schritten im Installationsassistent.
 
-.. attention:: Der Installationsassistent darf auf keinen Fall über http://www.ihredomain.de/web/install.php erreichbar sein, dies bedeutet dass andere Ordner als der Ordner web im Internet erreichbar sind!
+.. attention:: Der Installationsassistent darf auf keinen Fall über https://www.ihredomain.de/web/install.php erreichbar sein, dies bedeutet dass andere Ordner als der Ordner web im Internet erreichbar sind!
 
 .. |image0| image:: /_static/img/screenshots/ordnerstruktur.jpg
    :class: alignnone size-full wp-image-1878

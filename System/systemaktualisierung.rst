@@ -23,3 +23,21 @@ Schließen Sie während des Updates nicht das Browserfenster und wechseln Sie ni
 Achten Sie darauf keine weiteren Tabs oder Browserfenster mit Warexo geöffnet zu haben.
 
 Wenn das Update abgeschlossen ist werden Sie zum Login weitergeleitet, damit ist das Update abgeschlossen.
+
+Vor und nach einem Update
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Lesen Sie vorab die :doc:`/Release Notes/index` der verfügbaren Version.
+Prüfen Sie, ob sich die Voraussetzungen, Plugin-Konfigurationen oder
+Arbeitsabläufe geändert haben.
+
+Erstellen Sie eine vollständige :doc:`Datensicherung <backups>`.
+Stellen Sie sicher, dass Benutzer und POS-Terminals während der
+Aktualisierung nicht weiterarbeiten.
+
+Kontrollieren Sie nach der erneuten Anmeldung den angezeigten
+Versionsstand und mögliche Hinweise im Dashboard. Prüfen Sie auch
+die wichtigen Hintergrundaufgaben, die angeschlossenen
+Vertriebskanäle und den WAWIListener. Wenn das Update einen Fehler
+meldet, dokumentieren Sie den Status und wenden Sie sich an den
+Support, bevor Sie den Vorgang wiederholen.

@@ -10,7 +10,7 @@ Datenbank Einstellungen
 
 Geben Sie hier die Zugangsdaten zu Ihrer MySQL Datenbank ein, 
 legen Sie diese bitte vorher in Ihrem Hosting Control Panel oder direkt auf dem Server an. 
-Es muss sich um eine MySQL 5 Datenbank handeln.
+Die Datenbankversion muss zu den :doc:`Systemvoraussetzungen <systemvoraussetzungen>` Ihrer Warexo-Version passen.
 
 Datenbank Initialisierung
 ~~~~~~~~~~~~~~~~~~~~~~~~~

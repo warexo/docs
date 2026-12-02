@@ -1,70 +1,123 @@
-Benutzerverwaltung
-##################
+Benutzer und Zugriffsrechte
+###########################
 
-Sie können in Warexo beliebig viele Benutzer anlegen die mit der Software arbeiten können. Sie können genau festlegen welche Funktionen die Benutzer sehen und verwenden können.
+Für jeden Mitarbeiter sollte ein eigener Benutzer angelegt sein.
+So lassen sich Änderungen nachvollziehen und Berechtigungen
+gezielt vergeben.
 
 Benutzer anlegen
 ~~~~~~~~~~~~~~~~
 
-Öffnen Sie den Bildschirm :menuselection:`Systemverwaltung --> Rechte --> Benutzer` und klicken Sie auf 
-:guilabel:`Neuer Benutzer` um einen neuen Benutzer anzulegen.
+Öffnen Sie :menuselection:`Systemverwaltung --> Rechte --> Benutzer`
+und wählen Sie :guilabel:`Neuer Benutzer`.
 
 Aktiv
-    Nur aktive Benutzer können sich in das System einloggen.
-
-Benutzername
-    Der Benutzername der für den Login verwendet wird.
-
-E-Mail
-    Die E-Mail Adresse an die Systemmails für diesen Benutzer versendet werden.
-
+    Nur aktive Benutzer können sich anmelden.
+Benutzername und E-Mail
+    Anmeldename und E-Mail-Adresse des Mitarbeiters.
 Passwort
-    Das Passwort mit dem sich der Benutzer einloggt - bitte verwenden Sie unbedingt sichere Passwörter (länger als 8 Zeichen, Sonderzeichen + Zahlen)
-
-Vorname / Nachname
-    Vor- und Nachname des Benutzers
-
+    Verwenden Sie ein starkes, individuelles Passwort.
+Vorname und Nachname
+    Name des Mitarbeiters für die Zuordnung im System.
 Mandanten
-    Wenn Sie einem Benutzer Mandanten zuweisen kann er sich nur in diesen Mandanten anmelden.
+    Weisen Sie die Mandanten zu, in denen der Benutzer arbeiten soll.
+WAWIListener-Benutzer und WAWIListener Server
+    Zuordnung für die Druck- und Listener-Funktionen.
+Bedienernummer (POS) und POS PIN
+    Anmeldedaten für den Kassenbetrieb, falls der Benutzer eine Kasse
+    bedienen soll.
 
-WAWIListener-Benutzer
-    Mit dieser Funktion können Sie WAWIListener und Systembenutzer zusammenfassen, wählen Sie einfach als welcher Benutzer der
-    Benutzer behandelt werden soll wenn der WAWIListener sich mit dem System verbindet. Leer lassen wenn nicht benötigt.
+Benutzergruppen
+~~~~~~~~~~~~~~~~
 
-WAWIListener Server
-    Wenn im Unternehmen ein zentraler WAWIListener Server verwendet wird geben Sie hier die entsprechende URL ein.
+Unter :menuselection:`Systemverwaltung --> Rechte --> Benutzergruppen`
+können Sie gemeinsame Einstellungen für mehrere Mitarbeiter verwalten.
+Vergeben Sie einen Titel und eine eindeutige Kennung und ordnen Sie den
+Benutzern die entsprechenden Gruppen zu.
 
-Bedienernummer (POS) / POS PIN
-    Wenn Sie möchten dass sich ein Benutzer an der Kasse anmelden kann weisen Sie ihm eine Bedienernummer und eine POS PIN zu.
+Die Gruppen können freigeschaltete Seiten, ausgeschlossene Routen
+und Widgets sowie erlaubte Retourenmaßnahmen enthalten. Individuelle
+Benutzereinstellungen und Gruppeneinstellungen wirken zusammen.
 
-Freischalten / Ausschließen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Berechtigungen
+~~~~~~~~~~~~~~~
 
-Warexo erlaubt eine feingranulare Einstellung der erlaubten Funktionen für einen Benutzer. 
-Sobald Sie einen der folgenden Punkte freischalten sind alle weiteren Punkte gesperrt (White-List). 
-Alternativ können Sie auch einzelne Punkte ausschließen (Black-List) oder eine beide Funktionen mischen.
+Warexo unterscheidet zwischen Seiten, einzelnen Aktionen und Widgets.
 
 Seiten
-    Seiten beziehen sich in Warexo auf vollständige Navigationspunkte die Links in der Navigationsleiste zu finden sind.
-    Eine Seite wäre z.B. Aufträge (order) oder Produkte (product).
-
+    Ein Navigationsbereich, etwa die Auftragsliste oder Produktliste.
 Routen
-    Routen bezeichnen einzelne Funktionen innerhalb des Systems.
-    Eine Route wäre zum Beispiel das Bearbeiten von Produkten (product) oder das Stornieren von Aufträgen (order_storno)
-
+    Funktionen innerhalb der Anwendung, beispielsweise das Stornieren
+    einer Bestellung.
 Widgets
-    Widgets sind die einzelnen Feldgruppen innerhalb der Warenwirtschaft. Dies könnte das Dashboard sein,
-    die Lieferanten eines Produkts (wid-id-product-vendors). Die IDs der einzelnen Widgets finden Sie über den Browser heraus.
-    Eine Anleitung hierzu stellen wir in Kürze bereit.
+    Einzelne Bereiche einer Seite, etwa Lagerdaten im Artikel oder
+    Kundenzahlungen im Auftrag.
 
-Gruppen
-    Viele Datensätze lassen sich einzelnen Gruppen zuweisen,
-    hiermit können Sie zum Beispiel Aufträge zu bestimmten Sachbearbeitern zuordnen oder
-    Produkte nur von bestimmten Benutzern bearbeiten lassen.
+Wenn Sie einzelne Seiten oder Routen ausdrücklich freischalten,
+beschränken Sie damit den betreffenden Zugriff auf die freigegebenen
+Einträge. Ausschlüsse können den Zugriff weiter einschränken.
+Beachten Sie bei der Konfiguration auch bereits zugeordnete Gruppen.
 
-    Ausschlussgruppen negieren dieses Verhalten, schließen also Benutzer explizit von Gruppen aus.
+Ein ausgeblendetes Widget ist keine allgemeine Berechtigungssperre
+für alle Aktionen, die den gleichen Datensatz betreffen. Beschränken
+Sie die relevanten Funktionen über die dafür vorgesehenen Rechte.
+
+Die Kennung eines individuellen Formularwidgets wird im
+:doc:`/Formular-Assistent/formulare` unter :guilabel:`Ident.`
+angezeigt. Verwenden Sie die richtige Kennung statt einer frei
+gewählten Bezeichnung.
+
+Objektgruppen
+~~~~~~~~~~~~~
+
+Objektgruppen beziehen sich auf Datensätze statt auf einzelne
+Navigationsseiten. Sie können damit beispielsweise Aufträge
+bestimmten Mitarbeitern zuordnen oder auf eine Gruppe von Produkten
+beschränken.
+
+Unter :menuselection:`Systemverwaltung --> Rechte --> Objektgruppen`
+legen Sie den Titel und die betroffene Entity fest. Bedingungen und
+Ausschlussbedingungen erlauben die Abgrenzung der Datensätze.
+Die erweiterte DQL-Konfiguration ist für Administratoren vorgesehen.
+
+Beispiele für Rollen
+~~~~~~~~~~~~~~~~~~~~
+
+Lager
+    Zugriff auf die benötigten Lager, Produkte, Lagerbuchungen und
+    Picklisten. Für WMS-Benutzer siehe :doc:`/WMS/einrichtung`.
+Verkauf
+    Zugriff auf Kunden, Angebote, Aufträge und die für die
+    Auftragsbearbeitung vorgesehenen Aktionen.
+Buchhaltung
+    Zugriff auf Rechnungen, Rechnungskorrekturen, Zahlungsabgleich
+    und die benötigten Kreditorenbereiche.
+
+Die Beispiele sind keine fertigen Rechtevorlagen. Legen Sie fest,
+wer sensible Aktionen wie Rückzahlungen, Änderungen an Workflows
+oder Benutzerverwaltung tatsächlich ausführen darf.
+
+Zwei-Faktor-Authentifizierung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Klicken Sie auf Ihren Benutzernamen in der oberen Leiste.
+Dort können Sie die Authentifizierung mit Google Authenticator
+einrichten. Scannen Sie den angezeigten QR-Code in der
+Authenticator-App und klicken Sie auf :guilabel:`Aktivieren`.
+
+Bei der folgenden Anmeldung verwenden Sie zusätzlich zum Passwort
+den von der App erzeugten Code. Geben Sie den QR-Code, den
+Einrichtungsschlüssel und die Anmeldecodes nicht weiter.
+
+Wenn ein Mitarbeiter sein Gerät verloren hat, wenden Sie sich
+an den zuständigen Administrator. Dieser muss die Identität und
+Berechtigung des Mitarbeiters prüfen, bevor der Zugang neu
+eingerichtet wird.
 
 WMS-Zugang
 ~~~~~~~~~~
 
-Für die Arbeit in der WMS-Oberfläche muss dem Benutzer die Gruppe :guilabel:`WMS` zugewiesen sein. Siehe :doc:`/WMS/einrichtung`.
+Die Benutzergruppe :guilabel:`WMS` erlaubt die Nutzung der
+WMS-Oberfläche. Wenn ein Benutzer ausschließlich dort arbeiten
+soll, können Sie ihm zusätzlich die Gruppe :guilabel:`Nur WMS`
+zuordnen. Siehe :doc:`/WMS/einrichtung`.

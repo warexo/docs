@@ -22,7 +22,7 @@ Ident.
     automatisch eine neue Zahlungsart erzeugt
 
 Sortierung
-    Versandarten werden aufsteigend sortiert angezeigt
+    Zahlungsarten werden aufsteigend sortiert angezeigt
 
 Zuordnungsschlüssel
     Kann verwendet werden um Zahlungsarten beim Import aus Fremdsystemen zuzuweisen

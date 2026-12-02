@@ -12,3 +12,5 @@ System
    zahlungsarten
    benutzerverwaltung
    nummernkreise
+   backups
+   hintergrundjobs

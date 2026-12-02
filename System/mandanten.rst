@@ -216,3 +216,35 @@ Zuweisungen
 
 Innerhalb der Listen haben Sie die Möglichkeit komfortabel Produkte, Kategorien etc.
 von anderen Mandanten zu diesem Mandanten zuzuweisen.
+
+
+Mandanten im Alltag
+~~~~~~~~~~~~~~~~~~~
+
+Öffnen Sie über :menuselection:`Einstellungen --> Mandant --> Stamm`
+die Einstellungen des aktuell gewählten Mandanten. Über die
+Mandantenauswahl in der Oberfläche können Benutzer zwischen
+den ihnen zugeordneten Mandanten wechseln.
+
+Prüfen Sie vor einer Lagerbuchung, einem Import, einem Export
+oder der Änderung eines Workflows immer den aktiven Mandanten.
+Ein Teil der Stammdaten und Lager kann gemeinsam verwendet
+werden, während Aufträge und Konfigurationen dem jeweiligen
+Mandanten zugeordnet sind.
+
+Neue Mandantenoptionen
+~~~~~~~~~~~~~~~~~~~~~~
+
+:guilabel:`Bestand auf Klärplätzen getrennt reservieren`
+    Beeinflusst die getrennte Berücksichtigung von Klärplatzbeständen.
+    Siehe :doc:`/Wareneingang/Einstellungen/lagerplaetze`.
+:guilabel:`WMS Pickprofile`
+    Einstellungen zur Auftragsauswahl im WMS.
+    Siehe :doc:`/WMS/pickprofile`.
+:guilabel:`Rechnungssperre bis` und
+:guilabel:`Rechnungssperre bei twig-Bedingung`
+    Beschränken die Erstellung von Rechnungen.
+    Siehe :doc:`/Auftragsbearbeitung/rechnungen`.
+:guilabel:`Suchindex für Grids`
+    Technische Konfiguration der Suche in Tabellenansichten.
+    Siehe :doc:`/Formular-Assistent/grids`.
