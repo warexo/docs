@@ -357,3 +357,14 @@ Version 2.1.36 wurde zunächst als Vorschau bereitgestellt.
 
 Die Anleitung zur Installation des Updates finden Sie unter
 :doc:`/System/systemaktualisierung`.
+
+
+Anleitungen zu den neuen Funktionen
+-----------------------------------
+
+* :doc:`/WMS/index`
+* :doc:`/Automatisierung/katalog`
+* :doc:`/Formular-Assistent/index`
+* :doc:`/Buchhaltung/xrechnung`
+* :doc:`/Vertriebskanaele/index`
+* :doc:`/Versand/index`
