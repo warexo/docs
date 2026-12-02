@@ -634,7 +634,7 @@ Definiert einen benutzerdefinierten Primärschlüssel für die Entität. Dies er
       "__customPrimaryKey": "uniqNumber",
       "uniqNumber": "550e8400-e29b-41d4-a716-446655440000",
       "customer": "123",
-      "items": [...]
+      "items": [{"quantity": 2, "product": "5a8b7cfc-6a4b-11e4-8574-4061862b83cf"}]
     }
 
 Wenn eine Entität mit demselben ``uniqNumber`` bereits existiert, wird diese aktualisiert statt eine neue zu erstellen.

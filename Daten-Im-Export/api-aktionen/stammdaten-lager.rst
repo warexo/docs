@@ -151,3 +151,42 @@ Produkte am Lagerplatz. Druckkontext ist der authentifizierte Benutzer.
 Jedes Produkt wird einmal berücksichtigt. Bei mehreren Buchungen desselben
 Produkts gilt die Restmenge der zuerst berücksichtigten Buchung. Die Response
 enthält keine Etikettendatei.
+
+
+Lagerbuchungsentwurf vormerken
+------------------------------
+
+``POST /api/v1/action/placedeliverysubmission``
+
+Markiert eine bereits vorhandene Lagerbuchung als Entwurf
+und vergibt bei Bedarf Buchungs- und Belegnummer. Die Aktion
+legt keinen Artikelbestand an; die Buchung muss getrennt
+abgeschlossen werden.
+
+.. code-block:: json
+
+   {
+     "id": "{vendor_order_delivery_id}"
+   }
+
+Das Feld ``id`` ist erforderlich und bezeichnet einen vorhandenen
+Datensatz des Typs ``VendorOrderDelivery``.
+
+**Response:** JSON-Array ohne weitere Daten (``[]``).
+
+Lagerbuchungsentwurf buchen
+---------------------------
+
+``POST /api/v1/action/bookdeliverysubmission``
+
+Bucht den angegebenen Lagerbuchungsentwurf. Eine bereits
+abgeschlossene Buchung wird abgelehnt. Die für den Entwurf
+konfigurierten Positionen und Lagerplätze müssen korrekt sein.
+
+.. code-block:: json
+
+   {
+     "id": "{vendor_order_delivery_id}"
+   }
+
+**Response:** JSON-Array ohne weitere Daten (``[]``).

@@ -298,3 +298,86 @@ Speichert den Anzeigezustand des Filterbereichs im Benutzerkontext.
    }
 
 **Response:** ``200 OK``, leerer Body.
+
+
+Workflow anhand der Ereigniskennung auslösen
+--------------------------------------------
+
+``POST /api/v1/action/raiseworkflowevent``
+
+Im Gegensatz zum oben beschriebenen Routenaufruf übergeben
+Sie hier die Ereigniskennung (Ident) und die ID der Zielentität.
+Bei einem benutzerdefinierten Workflow-Event ermittelt Warexo
+den zugehörigen Entitätstyp aus dessen Konfiguration. Andernfalls
+geben Sie den Entitätstyp zusätzlich an.
+
+.. code-block:: json
+
+   {
+     "event": "{workflow_ident}",
+     "entityId": "{order_id}",
+     "entityType": "AggrosoftWAWIBundle:Order"
+   }
+
+**Response:**
+
+.. code-block:: json
+
+   {
+     "id": "{order_id}",
+     "executed": true
+   }
+
+``executed`` gibt an, ob ein zugehöriger Workflow ausgeführt
+wurde. Verwenden Sie ausschließlich Ereignisse, die für
+den vorgesehenen Datensatz konfiguriert und freigegeben sind.
+
+Report starten
+--------------
+
+``POST /api/v1/action/startreport``
+
+Startet die Hintergrundgenerierung eines vorhandenen Reports.
+
+.. code-block:: json
+
+   {
+     "id": "{report_id}"
+   }
+
+Wenn ein Reportjob vorliegt, enthält die Antwort seine ID
+im Feld ``reportJobId``. Die Antwort bedeutet noch nicht,
+dass die Berichtdatei fertiggestellt wurde.
+
+Hintergrundaufgabe einreihen
+----------------------------
+
+``POST /api/v1/placetask``
+
+Registriert eine Hintergrundaufgabe für eine unterstützte
+API-Aktion. Beispiel für das Starten eines Reports:
+
+.. code-block:: json
+
+   {
+     "apiAction": "startreport",
+     "data": {
+       "id": "{report_id}"
+     },
+     "idempotenceKey": "{eindeutiger_schluessel}"
+   }
+
+Die Antwort enthält die ID der Aufgabe:
+
+.. code-block:: json
+
+   {
+     "id": "{task_id}"
+   }
+
+Eine bereits ausstehende Aufgabe mit demselben optionalen
+``idempotenceKey`` wird wiederverwendet. Dies ist keine
+dauerhafte Duplikatsperre nach Abschluss oder Fehlschlag.
+Der Hintergrundprozess muss für die Ausführung eingerichtet
+sein. Verwenden Sie eindeutige Schlüssel je beabsichtigtem
+Vorgang und kontrollieren Sie den Abschluss.
