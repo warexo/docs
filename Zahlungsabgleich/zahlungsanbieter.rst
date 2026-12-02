@@ -49,6 +49,10 @@ Stripe
    :guilabel:`Bei Retoure/Storno Zahlung erstatten`.
    Die Stripe-Informationen können im Auftrag angezeigt werden.
 
+Telecash
+   Siehe :doc:`/Plugins/telecash` für die Online-Zahlung
+   über einen Extranet-Zahlungslink.
+
 Verwenden Sie ausschließlich die autorisierten Zugangsdaten
 Ihres Kontos. Geben Sie Schlüssel nicht in Supporttickets oder
 Screenshots weiter.

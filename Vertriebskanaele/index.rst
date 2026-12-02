@@ -21,5 +21,6 @@ Anbindungen
 * :doc:`/Plugins/kaufland`
 * :doc:`/Plugins/mirakl`
 * :doc:`/Plugins/check24`
+* :doc:`/Plugins/avocado`
 * :doc:`/Plugins/api-vertriebskanaele`
 * :doc:`/Daten-Im-Export/webshop`

@@ -239,3 +239,7 @@ Sobald ein Auftrag angelegt und eine Rechnung erstellt wurde, vermeiden
 Sie Änderungen am zugrunde liegenden Angebot. Für nachträgliche
 Preis- oder Mengenkorrekturen stehen die dafür vorgesehenen
 :doc:`rechnungskorrekturen` und :doc:`retouren` zur Verfügung.
+
+
+Für häufig verwendete Aktionen bei der Angebotserfassung
+können Sie :doc:`/Plugins/tastatur-shortcuts` einrichten.

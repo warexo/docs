@@ -22,3 +22,5 @@ Einrichtung der Schnittstellen
 * :doc:`/Plugins/fedex`
 * :doc:`/Plugins/ups`
 * :doc:`/Plugins/internetmarke`
+* :doc:`/Plugins/arriva`
+* :doc:`/Plugins/go-express`

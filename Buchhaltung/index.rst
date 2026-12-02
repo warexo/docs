@@ -25,3 +25,4 @@ Ausgangsrechnungen
 * :doc:`/Auftragsbearbeitung/rechnungen`
 * :doc:`/Auftragsbearbeitung/rechnungskorrekturen`
 * :doc:`/Plugins/datev`
+* :doc:`/Plugins/swiss-qr-bill`

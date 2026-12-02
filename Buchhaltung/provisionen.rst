@@ -17,6 +17,9 @@ Prüfen Sie dort die zugrunde liegenden Aufträge, den
 Auszahlungszeitpunkt und die vereinbarten Konditionen.
 Siehe :doc:`/Auftragsbearbeitung/vermittler`.
 
+Für Affiliate-Transaktionen aus Adcell gibt es eine eigene
+Anbindung. Siehe :doc:`/Plugins/adcell`.
+
 Kommissionsverträge
 ~~~~~~~~~~~~~~~~~~~
 

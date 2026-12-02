@@ -147,3 +147,20 @@ nicht als bereits getestete oder abschließend geklärte Bedienung ausgegeben:
 - Die ursprünglichen fehlenden JSON-Schemadateien für Bestellpositionen und
   Newsletter-Abonnenten sind weiterhin nicht vorhanden. Neue CSV-Beispiele
   sind als Ausgangsdaten und nicht als fertige Schemas gekennzeichnet.
+
+## Nachprüfung weiterer Plugins
+
+Für Adcell, Avocado, Swiss QR Bill, Arriva, GO! Express und Telecash
+sind sowohl Einstellungen als auch eine zugehörige Verarbeitung im
+Quellcode vorhanden. Die sechs Anleitungen unter `Plugins/` erläutern
+die Einrichtung, den jeweiligen Arbeitsablauf und die Einschränkungen.
+Sie sind auch aus den zugehörigen Fachkapiteln verlinkt.
+
+Die Schnittstellen wurden anhand des Warexo-Codes geprüft, nicht mit
+einem Anbieter-Konto. Die aktuelle anbieterseitige Freischaltung und
+Vertragsvoraussetzungen bleiben daher offen.
+
+Auch das Plugin Tastatur-Shortcuts hat konfigurierbare Buchstaben und
+zugehörige Zugriffstasten in den Formularvorlagen. Die Anleitung
+beschränkt sich auf diesen belegten Funktionsumfang; einzelne Aktionen
+hängen von der verwendeten Formularansicht ab.
