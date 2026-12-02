@@ -10,3 +10,7 @@ Vertriebskanäle
 
 Mandanten
     Gibt die Mandanten an in denen das Produkt verfügbar ist
+
+Vor der Übertragung in mehrere Kanäle prüfen Sie die Preise,
+Artikelnummern und erforderlichen Pflichtdaten je Kanal.
+Siehe :doc:`/Vertriebskanaele/index`.

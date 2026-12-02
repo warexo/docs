@@ -165,3 +165,16 @@ Cronjobs einrichten
 
 Bitte richten Sie die jeweiligen Cronjobs ein die Ihnen in den Plugin Einstellungen angezeigt werden
 (Bestellimport und Artikelexport) - jenachdem wie Sie den Cronjob konfigurieren werden Artikel exportiert und Aufträge importiert.
+
+Produktdatenabgleich und aktuelle Exporte
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Öffnen Sie :menuselection:`Produkte --> Verkaufskanäle --> eBay`, um
+den Status Ihrer Angebote und Fehler beim Export einzusehen.
+Mit :guilabel:`Produktdaten importieren` können Sie vorhandene
+Produktdaten übernehmen. Kontrollieren Sie Variantenmerkmale und
+die Zuordnung zu vorhandenen Angeboten.
+
+Für sicherheitsbezogene Produktinformationen stehen am Artikel
+unter anderem GPSR-Piktogramme und Sicherheitshinweise bereit.
+Siehe :doc:`/Vertriebskanaele/arbeitsablauf`.

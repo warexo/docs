@@ -89,3 +89,18 @@ mit einem Artikel und prüfen Sie das Ergebnis in Shopware.
 .. note:: Ändern Sie bestehende Mappings mit Bedacht: Eine falsche Zuordnung
    kann dazu führen, dass Werte fehlen oder im falschen Feld landen. Bewahren
    Sie den bisherigen Inhalt auf, bevor Sie ihn ändern.
+
+Neue Funktionen der Shopware-Anbindung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Neuere Versionen berücksichtigen zusätzliche Produktmedien,
+digitale Produkte, Cross-Selling für Zubehör und Restwertgutscheine.
+Die Sichtbarkeit der Produkte im Shop kann konfiguriert werden.
+Beachten Sie bei Staffelpreisen die Schnittstelleneinstellungen.
+
+Mit :guilabel:`Nur versendete Bestellungen importieren` beschränken
+Sie den Import auf bereits versandte Aufträge. Dies ist nur geeignet,
+wenn solche Aufträge nicht erneut als offener Warenausgang
+bearbeitet werden sollen.
+
+Siehe :doc:`/Vertriebskanaele/arbeitsablauf`.
