@@ -40,5 +40,8 @@
   ],
   "variation_fields": [],
   "import_mode": 0,
-  "groups": []
+  "groups": [],
+  "missing_column_policy": 0,
+  "archive_logs": false,
+  "last_updated": 0
 }

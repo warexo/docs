@@ -19,9 +19,66 @@ einlesen. In der HBCI-Ansicht steht das Formular
 Die Importfunktion erkennt auch die XML-Formate camt.052
 und camt.053.
 
-Für CSV-basierte Bankdaten gibt es Importmöglichkeiten;
-das benötigte Mapping hängt vom Bankformat ab. Stimmen Sie
-die Spalten und Betragsvorzeichen vor einem Import ab.
+Bankumsätze aus CSV
+~~~~~~~~~~~~~~~~~~~
+
+Verwenden Sie für eine CSV-Datei den
+:doc:`CSV-Import </Daten-Im-Export/csv-import>` unter
+:menuselection:`Systemverwaltung --> Im-/Export --> CSV-Import`
+und wählen Sie die Tabelle :guilabel:`HBCI`.
+
+Eine Ausgangsdatei für einen Zahlungseingang kann etwa
+so aufgebaut sein (fiktive Daten):
+
+.. code-block:: text
+
+   Buchungs-ID;Datum;Valuta;Betrag;Auszahlung;Name;Konto;Saldo;Art;Referenz;Zweck
+   DOKU-BUCH-1;2026-12-01;2026-12-01;40.00;0;Beispielkunde;DOKU-KONTO;140.00;X;REF-1;Auftrag 12345
+
+Die Feldzuordnung richtet sich nach den tatsächlichen
+Spalten Ihrer Bankdatei. In Warexo stehen unter anderem
+folgende Datenfelder zur Verfügung:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 50 50
+
+   * - CSV-Feld im Beispiel
+     - WAWI-Feld
+   * - Buchungs-ID
+     - ``ForeignId``
+   * - Datum
+     - ``BookDate``
+   * - Valuta
+     - ``Valuta``
+   * - Betrag
+     - ``Amount``
+   * - Auszahlung
+     - ``Outpayment``
+   * - Name
+     - ``CustomerName``
+   * - Konto
+     - ``Account``
+   * - Saldo
+     - ``Balance``
+   * - Art
+     - ``BookType``
+   * - Referenz
+     - ``Reference``
+   * - Zweck
+     - ``Purpose``
+
+Verwenden Sie eine je Buchung und Mandant eindeutige,
+stabile Buchungs-ID als Primärschlüssel. Bei
+Zahlungseingängen muss ``Outpayment`` den Wert 0 haben.
+Stimmen Sie bei Auszahlungen die Vorzeichen und die
+Kennzeichnung mit dem Bankformat ab. Verwenden Sie
+keinen Import, der bestehende Buchungen vorher löscht.
+
+Kontrollieren Sie die neuen Umsätze in der Bankliste,
+bevor Sie sie Aufträgen oder Verbindlichkeiten zuordnen.
+Das Beispiel ist ein Feldmapping, kein fertig getestetes
+Bankschema.
 
 Zahlungseingänge prüfen
 ~~~~~~~~~~~~~~~~~~~~~~~~~

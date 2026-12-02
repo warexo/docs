@@ -26,7 +26,7 @@ Vor der Überarbeitung erzeugte der strenge Sphinx-Build Warnungen wegen fehlend
 - In Connector-, Shopware-, POS-, Release-Notes- und Lieferantenvariablen-Seiten gibt es RST-Formatierungsfehler. Ein API-Beispiel ist kein gültiges JSON.
 - Sphinx meldet veraltete beziehungsweise nicht unterstützte Theme-Optionen.
 
-Die fehlenden Dateien werden nicht durch erfundene Import- oder Reportschemas ersetzt. Die Downloadverweise wurden entfernt und der tatsächliche Verfügbarkeitsstand beschrieben. Für CSV-Importe stehen neue Beispieldateien bereit.
+Die ursprünglichen Dateien wurden nicht wiedergefunden. Für das Angebotswidget steht inzwischen ein neues, aus dem Importcode abgeleitetes Schema mit CSV-Beispiel bereit. Der alte Newsletter-Report wird nicht als Einwilligungsnachweis nachgebaut; stattdessen ist die Auswertung der synchronisierten Newsletter-Gruppe beschrieben.
 
 ## Priorisierter Arbeitsvorrat
 
@@ -129,24 +129,29 @@ URLs sind erhalten geblieben.
 | P2 | Produktion und POS | `Produktion/` und überarbeitete POS-Abläufe einschließlich Guthaben |
 | P2 | Kunden und Spezialfunktionen | `Kunden/`, `Spezialfunktionen/`, Abonnements, Extranet, AI Prompts und DocuSign |
 
-## Nicht verifizierte Einzelheiten
+## Grenzen der fachlichen Prüfung
 
-Der Auftrag war ausdrücklich auf die Dokumentation beschränkt. Es wurden keine
-Anwendungstests, Testinstallationen, neuen Bildschirmaufnahmen oder
-Änderungen am Anwendungscode vorgenommen. Die folgenden Punkte werden
-nicht als bereits getestete oder abschließend geklärte Bedienung ausgegeben:
+Der Auftrag war ausdrücklich auf die Dokumentation beschränkt. Es wurden
+keine Anwendungstests, Testinstallationen, neuen Bildschirmaufnahmen oder
+Änderungen am Anwendungscode vorgenommen. Die folgenden Punkte sind
+abhängig von der konkreten Installation oder externen Systemen:
 
-- Exakte unterstützte Scanner- und GS1-Varianten, kundenspezifische WMS-
-  Formulare und erweiterte Pickprofil-Konfigurationen.
-- Anbieterabhängige Freischaltung und Lizenzumfang einzelner Plugins;
-  aktuelle externe Zugangsdaten und Portalschritte, die von den lokalen
-  Warexo-Einstellungen nicht zuverlässig abgeleitet werden können.
-- Details komplexer DQL-/Twig-Konfigurationen für individuelle Formulare,
-  Vertriebskanal-Mappings und Suchindizes.
-- Spezifische Hardware-Kompatibilität von POS und der konkreten TSE-Version.
-- Die ursprünglichen fehlenden JSON-Schemadateien für Bestellpositionen und
-  Newsletter-Abonnenten sind weiterhin nicht vorhanden. Neue CSV-Beispiele
-  sind als Ausgangsdaten und nicht als fertige Schemas gekennzeichnet.
+- Scanner- und TSE-Modellkompatibilität: Die WMS-Tastatureingabe und die
+  fest implementierten GS1-Erkennungsvarianten sind beschrieben,
+  aber physische Geräte und kundenspezifische Etiketten wurden nicht getestet.
+- Individuelle Formulare, DQL-/Twig-Ausdrücke, Suchindex-Initialisierung
+  und API-Mappings: Die vorhandenen Konfigurationsfelder und belegbaren
+  Beispiele sind dokumentiert. Mandantenspezifische Mappings und
+  Suchindexbestände lassen sich ohne deren Konfiguration nicht abnehmen.
+- Anbieterabhängige Freischaltung, Lizenzumfang und aktuelle Portalabläufe
+  setzen die jeweilige Schnittstelle und die autorisierten Anbieterkonten voraus.
+- Die ursprünglichen JSON-Dateien für Bestellpositionen und
+  Newsletter-Abonnenten waren weder im Repository noch in dessen
+  Git-Historie auffindbar. Das neu abgeleitete
+  Schema für Angebotspositionen wurde auf JSON- und CSV-Konsistenz geprüft,
+  nicht in einer Warexo-Installation importiert. Der alternative
+  Newsletter-Gruppenreport enthält keinen Anmeldezeitpunkt und ersetzt
+  keinen Einwilligungsnachweis.
 
 ## Nachprüfung weiterer Plugins
 
@@ -164,3 +169,44 @@ Auch das Plugin Tastatur-Shortcuts hat konfigurierbare Buchstaben und
 zugehörige Zugriffstasten in den Formularvorlagen. Die Anleitung
 beschränkt sich auf diesen belegten Funktionsumfang; einzelne Aktionen
 hängen von der verwendeten Formularansicht ab.
+
+
+## Abschluss der Nachprüfung
+
+Die ergänzende Prüfung hat auch die bislang knappen oder fehlenden
+Anleitungen zu den folgenden Funktionen berücksichtigt. Die Fundstellen
+sind in die normale Navigation und die jeweiligen Fachkapitel eingebunden.
+
+| Bereich | Ergänzung |
+| --- | --- |
+| WMS | GS1-Feldreihenfolgen und Scannergrenzen in `WMS/einrichtung.rst`; DQL-Beispiel und Sortierung in `WMS/pickprofile.rst`; zusätzliches Angebotsformular (Beta) |
+| Ersteinrichtung und System | `Erste-Schritte/dashboard.rst`, `System/stammdaten.rst`, `System/taxonomie.rst`, `System/wartung.rst` |
+| Artikel und Einkauf | `Artikelpflege/ean-verwaltung.rst`, Herstellerinformationen (GPSR), Gefahrgut-Feldpflege, Mehrfachaktionen, `Auftragsbearbeitung/einkaufslisten.rst` |
+| Formulare und Rechte | Eigene Artikelliste mit schreibgeschützten Spalten als Beispiel, Grid-Suchindex mit JSON-Aufbau, Widget-Kennungen und 2FA-Verwaltung |
+| Schnittstellen | Sieben weitere Plugin-Seiten; konkrete CHECK24-Einrichtung, Shopify-Datenfluss, Beispiel für API-Response-Mapping und Seitennavigation |
+| Finanzen und Kunden | Zahlungsanbieter und Cron-Abgleich, CSV-HBCI-Mapping, Provisionen, SEPA-Download und USt-IdNr.-Prüfung |
+| Datenimport und Reports | Schema und Beispiel-CSV für das Angebotswidget, zugehörige Anleitung; Newsletter-Gruppenreport mit Abgrenzung zur Einwilligung |
+| Spezialfunktionen | Extranet-Einrichtung, Menütypen, AI-Prompt-Konfiguration, DocuSign-Einstellungen und Grenzen der Standardoberfläche |
+
+Die bei der Nachprüfung erkannten Unterschiede zwischen vorhandener
+Einstellung und aktiver Verarbeitung sind in den Anleitungen vermerkt
+(z. B. Mollie-Tracking im Cron und Authorization-Auswahl der
+benutzerdefinierten API-Integration). Externe Angaben wurden nicht
+als geprüfte Funktionen ausgegeben.
+
+Alle P0-, P1- und P2-Themen sowie die nachträglich gefundenen
+Dokumentationslücken sind damit bearbeitet, soweit sie anhand
+der lokalen Implementierung sinnvoll beschrieben werden können.
+Die oben abgegrenzten Prüfungen an Geräten, Installationen,
+Anbieterkonten und Kundendaten bleiben davon getrennt.
+
+### Technische Abnahme
+
+- 201 RST-Seiten gegenüber 134 vor der WMS-Ergänzung.
+- Alle 201 Seiten sind vom Handbuchindex aus über die Sphinx-Toctrees
+  erreichbar; keine ursprüngliche RST-Seite wurde entfernt oder umbenannt.
+- Vollständiger HTML-Neubuild mit `sphinx-build -E -a -b html -n -W --keep-going`
+  erfolgreich, ohne Warnungen.
+- JSON und Beispiel-CSV für das neue Angebotswidget sind syntaktisch
+  und hinsichtlich der Feldzuordnung konsistent. Es wurden keine
+  produktiven Daten importiert.

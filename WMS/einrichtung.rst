@@ -111,3 +111,28 @@ Administratoren können im :menuselection:`Einstellungen --> Formular Assistent 
 bei einer Tabelle die Option :guilabel:`In WMS anzeigen` aktivieren.
 Die Liste erscheint danach für den entsprechenden Mandanten auf der WMS-Startseite.
 Welche Felder und Aktionen verfügbar sind, hängt vom eingerichteten Formular ab.
+
+
+Angebote und Kunden im WMS (Beta)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Neben den Lagerfunktionen kann Warexo über die
+benutzerdefinierten Grids auch kaufmännische
+Formulare im WMS anzeigen. Die Angebotsbearbeitung
+im WMS ist in den Release Notes von November 2026
+als Beta gekennzeichnet.
+
+Für die Einrichtung benötigen Sie ein passendes Grid
+und die zugehörigen Formulare für Angebote bzw. Kunden.
+Aktivieren Sie in den vorgesehenen Ansichten die
+Option :guilabel:`In WMS anzeigen` und prüfen Sie
+die Zuordnung zum Mandanten und die Benutzerrechte.
+Siehe :doc:`/Formular-Assistent/eigene-liste`.
+
+Öffnen Sie die zusätzliche Liste auf der WMS-Startseite,
+wählen Sie den Datensatz und bearbeiten Sie die
+angebotenen Felder. Wenn eine für den Auftragsablauf
+benötigte Funktion nicht angeboten wird, verwenden Sie
+das jeweilige Formular in der Hauptoberfläche.
+Die Grundfunktionen für Angebote sind unter
+:doc:`/Auftragsbearbeitung/angebote-anlegen` beschrieben.
