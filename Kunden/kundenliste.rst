@@ -134,3 +134,36 @@ Uploads
 ~~~~~~~~~~~~~
 
 Hier können Sie beliebige Dateianhänge zu einem Kunden hinterlegen z.B. unterschriebene Verträge
+
+Umsatzsteuer-Identifikationsnummer prüfen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Für eine Prüfung benötigt Warexo die USt-IdNr. des Mandanten,
+die USt-IdNr. des Kunden und dessen Firmen- und Adressdaten.
+Bei der Prüfung werden diese Angaben an den Abfragedienst
+übermittelt.
+
+#. Prüfen Sie unter :menuselection:`Einstellungen --> Mandant --> Stamm`
+   die eigene USt-IdNr.
+#. Öffnen Sie den betroffenen Firmenkunden. Kontrollieren
+   Sie die USt-IdNr., den Firmennamen, Straße, Postleitzahl
+   und Ort.
+#. Wählen Sie :guilabel:`Ust. ID prüfen`.
+#. Prüfen Sie die angezeigte Rückmeldung sowie die Felder
+   :guilabel:`Ust.-ID Status` und
+   :guilabel:`Zus. Info zum Ust-ID Status`.
+   Warexo speichert bei der manuellen Prüfung auch den
+   Zeitpunkt und den Statuscode.
+
+Bei einer Abweichung der Adressdaten sollten Sie die
+tatsächlichen Kundendaten klären, statt den Prüfstatus
+manuell als erfolgreich zu behandeln.
+
+Das Plugin :guilabel:`Umsatzsteuer Identifikationsnummern Check`
+enthält die Einstellung :guilabel:`Druck aktivieren`.
+Die aktuelle Abfrage speichert den Prüfstatus, stellt
+aber keinen eigenständigen gedruckten Nachweis bereit.
+
+Eine erfolgreich geprüfte USt-IdNr. entscheidet nicht
+allein über die steuerliche Behandlung eines Auftrags.
+Klären Sie diese bei Bedarf mit Ihrer Buchhaltung.
