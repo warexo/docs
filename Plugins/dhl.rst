@@ -94,3 +94,14 @@ und klicken Sie im oberen Menü auf :menuselection:`Intraship` und im Untermenü
 
 Nachdem Sie einen Versandschein beauftragt haben und dieser erstellt wurde können Sie im oberen Menü
 :menuselection:`Intraship` den Versandschein herunterladen oder direkt drucken.
+
+Zusätzliche Versandeinstellungen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Die neueren Versionen unterstützen unter anderem Absenderreferenz,
+Abholdatum, benutzerdefinierte Referenz und PDDP. Prüfen Sie die
+für Ihren Versandservice verfügbaren Einstellungen. Für DHL Express
+verwenden Sie die separate Anleitung :doc:`dhl-express`.
+
+Der Ablauf für Labelerstellung und Korrektur steht unter
+:doc:`/Versand/label`.

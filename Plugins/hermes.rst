@@ -41,3 +41,12 @@ und klicken Sie im oberen Menü auf :menuselection:`Hermes` und im Untermenü au
 
 Nachdem Sie einen Versandschein beauftragt haben und dieser erstellt wurde können Sie im oberen Menü
 :menuselection:`Hermes` den Versandschein herunterladen oder direkt drucken.
+
+Label und Versand
+~~~~~~~~~~~~~~~~~
+
+Wählen Sie im Auftrag die für Hermes konfigurierte Versandart.
+Prüfen Sie Empfängeradresse und Paketdaten und verwenden Sie die
+angebotene Labelerstellung. Nach einem Fehler kontrollieren Sie
+vor dem erneuten Aufruf, ob bereits eine Sendungsnummer existiert.
+Siehe :doc:`/Versand/label`.

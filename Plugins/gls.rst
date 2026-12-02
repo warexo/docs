@@ -59,3 +59,12 @@ Menü auf :guilabel:`GLS` und im Untermenü auf :guilabel:`Beauftragen`.
 
 Nachdem Sie einen Versandschein beauftragt haben
 und dieser erstellt wurde können Sie im oberen Menü :guilabel:`GLS` den Versandschein herunterladen oder direkt drucken.
+
+Aktuelle Versandoptionen
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+Die neueren Versionen unterstützen Nachnahme und eine
+:guilabel:`Benutzerdef. Referenz`. Bei der Gewichtsermittlung
+ist ein Mindestgewicht von 0,1 kg berücksichtigt.
+Prüfen Sie die tatsächlichen Paketdaten vor der Beauftragung.
+Siehe :doc:`/Versand/label`.

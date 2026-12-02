@@ -70,3 +70,14 @@ Menü auf :guilabel:`DPD` und im Untermenü auf :guilabel:`Beauftragen`.
 
 Nachdem Sie einen Versandschein beauftragt haben
 und dieser erstellt wurde können Sie im oberen Menü :guilabel:`DPD` den Versandschein herunterladen oder direkt drucken.
+
+Weitere Versandservices
+~~~~~~~~~~~~~~~~~~~~~~~
+
+Je nach konfigurierter Versandart und Vertrag können zusätzliche
+Optionen wie Shop2Shop, Food, Payment Term, Ident Check, Wunschort,
+abweichende Retourenadresse sowie Gefahrgut und LQ verfügbar sein.
+Stimmen Sie die Einstellungen mit DPD ab; eine aktivierte Option
+allein bedeutet nicht, dass ein konkreter Artikel befördert werden darf.
+
+Siehe :doc:`/Versand/label`.

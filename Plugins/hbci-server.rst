@@ -187,3 +187,6 @@ und erreichbar ist.
 
 Klicken Sie nun auf **Umsätze gegen prüfen** und Sie erhalten eine aufbereitet Liste von abgeglichenen Umsätzen zu den eingegangenen Bestellungen.
 Für die Verwendung dieser Funktion lesen Sie bitte den zugehörigen Abschnitt im Handbuch von Warexo.
+
+Die Bedienung des Zahlungsabgleichs einschließlich des Imports von
+Bankdateien ist unter :doc:`/Zahlungsabgleich/bank` beschrieben.
