@@ -102,3 +102,19 @@ der Lagerbestand wird anschließend automatisch entsprechend der Auswahl angepas
 
 Lagern Sie nun Ihre Ware entsprechend der Eingaben in die Lagerplätze ein.
 
+Teillieferung des Lieferanten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Wenn zehn Stück bestellt wurden, aber nur sechs eintreffen, übernehmen
+Sie beim Wareneingang lediglich die tatsächlich erhaltenen sechs Stück.
+Die noch nicht gelieferten vier Stück bleiben als offene Bestellmenge
+zur späteren Erfassung übrig. Bei der Folgelieferung wählen Sie dieselbe
+Lieferantenbestellung.
+
+Prüfen Sie vor der Buchung den Artikel, die Menge, den Lagerplatz und
+bei Bedarf die Seriennummer, Charge oder das MHD. Buchen Sie keine
+zusätzliche Menge nur deshalb, weil sie laut Bestellung erwartet wurde.
+
+Bei der Erfassung im WMS können Sie außerdem Paketschäden und nicht
+lesbare EANs dokumentieren. Eine Überbuchung oberhalb der erwarteten
+Menge muss dort bestätigt werden. Siehe :doc:`/WMS/lagerbuchungen`.

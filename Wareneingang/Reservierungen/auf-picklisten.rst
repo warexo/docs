@@ -12,3 +12,17 @@ kommissioniert oder gelöscht wird.
 
 .. Attention:: Achten Sie darauf Picklisten immer zu kommissionieren, offene Picklisten führen zu Fehlermeldungen bei
     Inventuren und blockieren den Versand des Auftrags.
+
+Offene Picklisten prüfen
+~~~~~~~~~~~~~~~~~~~~~~~
+
+Wenn ein Artikel für eine andere Pickliste reserviert ist, suchen Sie
+die betreffende Pickliste über ihre Nummer in
+:menuselection:`Auftragsverwaltung --> Picklisten`.
+Vergleichen Sie die dort vorgesehene Menge und den Lagerplatz mit dem
+aktuellen Bestand.
+
+Löschen Sie eine überholte, noch nicht kommissionierte Pickliste nur
+dann, wenn sie nicht mehr vom Lager bearbeitet wird. Weitere Hinweise
+finden Sie unter :doc:`/Auftragsbearbeitung/kommissionierungsarten` und
+:doc:`/WMS/kommissionierung`.

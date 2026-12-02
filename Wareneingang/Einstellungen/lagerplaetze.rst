@@ -63,3 +63,28 @@ Klärplatz: Bestand reservieren
 
 Packbox für Benutzer
     Wenn es sich um einen Boxenplatz handelt wird dieser nur für diesen Benutzer verwendet
+
+Klärplatz: Aus Kommissionierung ausschließen
+    Verhindert, dass Warexo diesen Platz bei der Ermittlung der
+    Lagerplätze für Picklisten berücksichtigt. Verwenden Sie diese
+    Option für Ware, die bis zur Klärung nicht entnommen werden soll.
+
+Klärplätze und Reservierungen
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Die beiden Klärplatzoptionen haben unterschiedliche Aufgaben:
+Die Bestandsreservierung betrifft die verfügbare Verkaufsmenge,
+der Ausschluss die Auswahl bei der Kommissionierung.
+
+Seit den Änderungen der Versionen 2.1.36 bis 2.1.40 gibt es unter
+:menuselection:`Einstellungen --> Mandant --> Stamm` die Option
+:guilabel:`Bestand auf Klärplätzen getrennt reservieren`.
+Zusätzlich lässt sich die Berücksichtigung dieser Reservierungen
+in den Bestellvorschlägen beeinflussen. Siehe
+:doc:`/Wareneingang/Einkauf/bestellvorschlaege`.
+
+Prüfen Sie nach dem Einrichten eines Klärplatzes deshalb sowohl die
+Bestandsanzeige als auch dessen Berücksichtigung in Picklisten.
+Ware auf einem Klärplatz sollte erst wieder für reguläre Aufträge
+verwendet werden, wenn sie tatsächlich freigegeben und entsprechend
+umgebucht wurde.

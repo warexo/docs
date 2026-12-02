@@ -61,3 +61,54 @@ Formel 6
 
 Formel 7
     Analog zu Formel 6, jedoch mit dem eingegebenen Bedarf berechnet
+
+Meldebestand
+~~~~~~~~~~~~
+
+Der Meldebestand dient als zusätzlicher Schwellenwert für die
+Bestellvorschläge. Ein positiver Meldebestand hat bei der Ermittlung
+des Fehlbestands Vorrang vor dem Mindestbestand. Berücksichtigt werden
+auch der Lagerpuffer, der verfügbare Bestand und bereits bestellte Mengen.
+
+Sie können die Werte über das Formular :guilabel:`Meldebestand hochladen`
+in den Bestellvorschlägen aus einer CSV-Datei übernehmen. Die Datei muss
+eine Kopfzeile mit Artikelnummer und Meldebestand enthalten:
+
+.. code-block:: text
+
+   Artikelnummer;Meldebestand
+   NB-100;10
+   NB-200;25
+
+Tragen Sie die exakten Spaltennamen in die Felder
+:guilabel:`Spalte für Artikelnummer` und
+:guilabel:`Spalte für Meldebestand` ein und laden Sie die Datei hoch.
+Warexo sucht die Artikel im aktiven Mandanten anhand ihrer Artikelnummer.
+
+.. warning::
+
+   Beim Hochladen werden zunächst die bisherigen Meldebestände aller
+   dem aktiven Mandanten zugeordneten Artikel zurückgesetzt. Die Datei
+   muss daher alle Meldebestände enthalten, die Sie beibehalten möchten.
+   Kontrollieren Sie die Spaltennamen und Artikelnummern vor dem Import.
+   Ein Wert von null wird nicht als positiver Meldebestand übernommen.
+
+Klärplatzbestand
+~~~~~~~~~~~~~~~~
+
+Bei getrennt reserviertem Klärplatzbestand kann die Berücksichtigung der
+entsprechenden Reservierungen in Bestellvorschlägen konfiguriert werden.
+Prüfen Sie bei abweichenden Vorschlägen zuerst diese Mandantenoptionen,
+bevor Sie Mindestbestand oder Meldebestand verändern.
+
+Vom Vorschlag bis zum Wareneingang
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Beispiel: Sie benötigen zehn Stück eines Artikels, haben noch vier
+verfügbare Stück auf Lager und bereits zwei beim Lieferanten bestellt.
+Ohne weitere Puffer oder Reservierungen fehlen vier Stück. Übernehmen
+Sie den Vorschlag auf die :doc:`bestellliste` und prüfen Sie dort den
+Lieferanten und die Bestellmenge vor dem Erstellen der Bestellung.
+
+Eine Bestellliste oder Lieferantenbestellung ist noch kein Wareneingang.
+Die tatsächliche Lieferung buchen Sie erst, wenn die Ware eintrifft.

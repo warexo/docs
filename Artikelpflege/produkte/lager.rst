@@ -39,3 +39,14 @@ Lagerkonditionen
 Verfügbare Lagerplätze
     Die erlaubten Lagerplätze für diesen Artikel wenn er statisch gelagert werden soll. Nur Lagerplätze mit der Kennzeichnung
     "Festplatz" können gewählt werden. Wenn keine Lagerplätze gewählt werden wird der Artikel chaotisch gelagert.
+
+Standard-Lagerplätze
+    Bei chaotischer Lagerhaltung können Sie bevorzugte Plätze für
+    den Wareneingang hinterlegen. Die Plätze werden bei offenen
+    Lieferantenbestellpositionen im WMS angezeigt. Sie sind nicht
+    mit den ausschließlich erlaubten Festplätzen zu verwechseln.
+
+Meldebestand
+    Ergänzender Schwellenwert für die Bestellvorschläge. Der Import
+    der Meldebestände ist unter :doc:`/Wareneingang/Einkauf/bestellvorschlaege`
+    beschrieben.
