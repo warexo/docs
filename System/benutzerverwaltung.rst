@@ -63,3 +63,8 @@ Gruppen
     Produkte nur von bestimmten Benutzern bearbeiten lassen.
 
     Ausschlussgruppen negieren dieses Verhalten, schließen also Benutzer explizit von Gruppen aus.
+
+WMS-Zugang
+~~~~~~~~~~
+
+Für die Arbeit in der WMS-Oberfläche muss dem Benutzer die Gruppe :guilabel:`WMS` zugewiesen sein. Siehe :doc:`/WMS/einrichtung`.

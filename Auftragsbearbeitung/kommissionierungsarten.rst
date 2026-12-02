@@ -43,3 +43,5 @@ deutlich reduziert da noch mehr Bestellungen gleichzeitig gepickt werden können
 *Nachteile:* Verschiedene Mitarbeiter für Picking und Packing empfohlen, höherer Personaleinsatz.
 
 *Ungeeignet für:* Kleine oder Mittelgroße Lager mit geringer Anzahl täglicher Bestellungen oder wenn hauptsächlich Bestellungen mit kleinen Artikeln vorliegen.
+
+Die Arbeit mit Picklisten am Scanner und am Packtisch ist unter :doc:`/WMS/kommissionierung` beschrieben.

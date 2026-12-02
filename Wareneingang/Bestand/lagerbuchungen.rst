@@ -70,3 +70,4 @@ Zusätzlich können Sie die Begründung für die Lagerbuchungen mit angeben.
 
 Artikel, die nicht auf Lager sind, werden nicht ausgebucht! Entsprechende Fehlermeldungen werden in der Notiz gespeichert.
 
+Ein-, Aus- und Umbuchungen per Scanner sind unter :doc:`/WMS/lagerbuchungen` beschrieben.

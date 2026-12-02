@@ -93,4 +93,4 @@ Wenn Sie die Artikelbestände im laufenden Betrieb, also Artikel für Artikel pf
 -  Sie erhalten nun die Möglichkeit vorhandene Lagerplätze via Inventur zu korrigieren oder einfach neue Bestände hinzuzubuchen, jenachdem ob der Artikel chaotisch oder statisch gelagert wird muss entweder ein Lagerplatz ermittelt werden oder Sie geben die gewünschte Menge einfach ein.
 -  Bestätigen Sie die Inventur und die Ware wird automatisch eingebucht
 
-
+Lagerplatzinventuren und rollende Inventuren können Sie auch direkt im WMS durchführen. Siehe :doc:`/WMS/inventur` und :doc:`/WMS/bestandsuebersicht`.
