@@ -26,8 +26,12 @@ Bestände und Bestellvorschläge.
 Materialbedarf und Entnahme
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Ein Produktionsauftrag gehört in Warexo zu einer internen
-Bestellung bzw. Lieferantenbestellposition. Unter
+Die Produktionsübersicht zeigt Lieferantenbestellpositionen
+für entsprechend gekennzeichnete Artikel. Legen Sie für den
+Produktionsbedarf eine Bestellung für den dafür konfigurierten
+Lieferanten an, wie unter :doc:`/Wareneingang/Einkauf/bestellungen`
+beschrieben. Fügen Sie den zu fertigenden Artikel mit der
+gewünschten Menge hinzu. Unter
 :menuselection:`Wareneingang --> Produktionsaufträge --> Aufträge`
 finden Sie die zu bearbeitenden Positionen. Prüfen Sie den
 Artikel, die Menge, den zugeordneten Produktionsauftrag
